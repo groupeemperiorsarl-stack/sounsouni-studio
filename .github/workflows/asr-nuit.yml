@@ -49,12 +49,13 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/asr
-          key: asr-outils-v1-py${{ steps.py.outputs.python-version }}
+          key: asr-outils-v2-py${{ steps.py.outputs.python-version }}
       - if: steps.cache.outputs.cache-hit != 'true'
         run: |
-          rm -rf ~/asr && python -m venv ~/asr
-          ~/asr/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          ~/asr/bin/pip install -q "nemo_toolkit[asr]==2.3.1" "numpy==1.26.4" "pyarrow==16.1.0" "datasets==2.19.2" boto3 jiwer librosa soundfile
+          # versions exactes de l'ordinateur d'essai (requirements-asr.txt), installées telles quelles par uv
+          rm -rf ~/asr && pip install -q uv && uv venv -q ~/asr --python python
+          uv pip install --python ~/asr/bin/python --no-deps -r asr-bambara/requirements-asr.txt --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
+          ~/asr/bin/python -c "import nemo.collections.asr, datasets, boto3, jiwer; print('outils prêts')"
       - name: Données de la nuit
         run: ~/asr/bin/python asr-bambara/preparer.py
       - name: Entraînement (processeur)
