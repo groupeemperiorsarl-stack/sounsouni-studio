@@ -2,7 +2,7 @@ name: Page Studio mobile en ligne (GitHub Pages)
 # La page est servie à une vraie adresse https (copier, partager vers Gemini, enregistrer une image marchent sur le téléphone) et se met à jour toute seule.
 # Une seule fois, sur GitHub : Settings → Pages → Source : « GitHub Actions ».
 on:
-  push: { branches: [main], paths: ["outils/studio_mobile.html", ".github/workflows/pages.yml"] }
+  push: { branches: [main], paths: ["outils/studio_mobile.html", ".github/workflows/pages.yml", "asr-bambara/tableau.html", "asr-bambara/resultats.json"] }
   workflow_dispatch:
   schedule: [{ cron: "23 * * * *" }]   # une fois Pages allumé par Issa, la page se met en ligne toute seule dans l'heure
 permissions: { contents: read, pages: write, id-token: write }
@@ -13,8 +13,9 @@ jobs:
     environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: outils }
+        with: { sparse-checkout: "outils\nasr-bambara" }
       - run: mkdir -p site && cp outils/studio_mobile.html site/index.html && cp outils/studio_mobile.html site/studio_mobile.html && touch site/.nojekyll
+          mkdir -p site/bambara-ai && cp asr-bambara/tableau.html site/bambara-ai/index.html && cp asr-bambara/resultats.json site/bambara-ai/resultats.json   # page des résultats de Sounsouni Bambara AI
       - uses: actions/configure-pages@v5   # essaie d'allumer GitHub Pages tout seul (source « GitHub Actions »)
         with: { enablement: true }
         continue-on-error: true
