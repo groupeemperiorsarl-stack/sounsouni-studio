@@ -5,7 +5,7 @@ Départ : **Soloni** de RobotsMali (licence CC-BY 4.0 : à citer, « basé sur S
 
 ## Chaque nuit, tout seul (`.github/workflows/asr-nuit.yml`, vers 1 h du matin)
 1. `voix_gemini.py` : Gemini (clé gratuite) lit des phrases du commerce (`phrases.py`), découpées phrase par phrase → R2 privé `asr-bambara/voix/`.
-2. `preparer.py` : vraie parole publique (jeu « afvoices », soynade-research, CC-BY-SA 4.0 ; quelques morceaux différents chaque nuit) + phrases du commerce.
+2. `preparer.py` : vraie parole publique (RobotsMali afvoices « human-corrected » ~159 h + bam-asr-early ~37 h, CC-BY 4.0 ; environ 14 morceaux différents chaque nuit, tout est vu en 10 nuits) + phrases du commerce.
 3. `entrainer.py` : entraînement **sur processeur** (pas de carte graphique) : tête CTC + 4 dernières couches. Départ = meilleur modèle du R2, sinon Soloni.
 4. `evaluer.py` : examen (vraie parole jamais vue `test/parole.jsonl`, extraits des leçons `test/lecons.jsonl`, phrases du commerce réservées à l'examen). Gardé **seulement s'il fait moins de fautes** → R2 privé `asr-bambara/modeles/meilleur.nemo` (+ 3 dernières versions datées).
 5. `resultats.json` → page **`tableau.html`** (GitHub Pages, se met à jour toute seule).
