@@ -1,1 +1,51 @@
-[]
+[
+ {
+  "jour": "2026-11-29",
+  "reference": "Soloni d'origine",
+  "avant": {
+   "parole": {
+    "mots": 0.3017,
+    "lettres": 0.1371,
+    "n": 300
+   },
+   "lecons": {
+    "mots": 0.472,
+    "lettres": 0.3232,
+    "n": 4
+   },
+   "commerce": {
+    "mots": 0.6364,
+    "lettres": 0.2745,
+    "n": 1
+   }
+  },
+  "apres": {
+   "parole": {
+    "mots": 0.2835,
+    "lettres": 0.1197,
+    "n": 300
+   },
+   "lecons": {
+    "mots": 0.528,
+    "lettres": 0.3578,
+    "n": 4
+   },
+   "commerce": {
+    "mots": 0.5455,
+    "lettres": 0.2549,
+    "n": 1
+   }
+  },
+  "garde": true,
+  "range": true,
+  "r2": true,
+  "donnees": {
+   "nuit": 0,
+   "parole": 15121,
+   "commerce": 19,
+   "examen_commerce": 1,
+   "heures": 8.75
+  },
+  "duree_min": 115
+ }
+]
