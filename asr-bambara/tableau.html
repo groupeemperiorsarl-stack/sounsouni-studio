@@ -15,14 +15,76 @@ h2{font-size:15px;margin:0 0 10px}.petit{font-size:12.5px;color:var(--gris)}
 table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:7px 4px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}th{color:var(--gris);font-weight:600}
 svg{width:100%;height:auto;display:block}.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--gris);margin-top:6px}.leg i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
 .vide{text-align:center;color:var(--gris);padding:24px 8px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}.btns button{flex:1 1 140px;border:0;border-radius:10px;padding:11px 8px;font:600 14px system-ui,sans-serif;color:#fff;background:var(--or)}
+.btns button.b2{background:#2563eb}.btns button.b3{background:var(--rouge)}.btns button.b4{background:#e5e7eb;color:var(--txt)}.btns button:disabled{opacity:.45}
+#etat{margin:10px 0 0;font-size:14px}#etat a{color:#2563eb}#jeton{display:none;margin-top:10px}#jeton input{width:100%;padding:9px;border:1px solid #ddd;border-radius:8px;font-size:14px}
+.lien{background:none;border:0;color:var(--gris);font-size:12px;text-decoration:underline;padding:6px 0 0}
 </style></head><body>
 <header><b>SOUNSOUNI BAMBARA AI</b><p>Reconnaissance de la voix en bambara — entraînement automatique chaque nuit</p></header>
 <main>
+<div class="carte"><h2>Commandes</h2>
+<div class="btns"><button id="b-lancer" onclick="cmd('lancer')">▶️ Lancer l'entraînement</button><button id="b-essai" class="b2" onclick="cmd('essai')">🧪 Essai rapide (30 min)</button>
+<button id="b-stop" class="b3" onclick="cmd('arreter')">⏹ Arrêter</button><button class="b4" onclick="etat()">🔄 Actualiser</button></div>
+<div id="etat" class="petit">Lecture de l'état…</div>
+<div id="jeton"><p class="petit">Collez votre jeton GitHub (le même que la page Studio mobile). Il reste seulement sur ce téléphone.</p><input id="tok" type="password" placeholder="github_pat_…"><div class="btns" style="margin-top:8px"><button onclick="garderJeton()">Enregistrer</button></div></div>
+<button class="lien" onclick="document.getElementById('jeton').style.display='block'">🔑 Changer le jeton</button></div>
 <div id="app"><div class="carte vide">Chargement…</div></div>
 <div class="carte petit">Comment lire : on compte les <b>mots faux</b> sur des phrases que le modèle n'a jamais entendues. Plus le chiffre est <b>bas</b>, mieux c'est.
 « Vraie parole » = voix réelles de Maliens ; « Commerce » = phrases de vente lues par une voix artificielle, gardées pour l'examen.
 Une nouvelle version n'est gardée que si elle fait moins de fautes. Basé sur Soloni de RobotsMali (licence CC-BY 4.0).</div>
 </main>
+<script>
+const RE='groupeemperiorsarl-stack/sounsouni-studio', API='https://api.github.com', WF='asr-nuit.yml';
+const tok=()=>{try{return localStorage.getItem('ss_tok')||''}catch(e){return ''}};
+const H=()=>{const h={'Accept':'application/vnd.github+json'};if(tok())h.Authorization='Bearer '+tok();return h};
+const $e=id=>document.getElementById(id);
+function garderJeton(){const v=$e('tok').value.trim();if(!v)return;try{localStorage.setItem('ss_tok',v)}catch(e){}$e('jeton').style.display='none';$e('etat').textContent='Jeton enregistré.';}
+async function demande(){
+  let n=0;try{n=+localStorage.getItem('ss_asr_n')||0}catch(e){}
+  if(n)return n;
+  const q=await fetch(API+'/search/issues?q='+encodeURIComponent('repo:'+RE+' is:issue label:bambara-ai'),{headers:H()}).then(r=>r.json());
+  if(q.items&&q.items.length)n=q.items[0].number;
+  else{const r=await fetch(API+'/repos/'+RE+'/issues',{method:'POST',headers:H(),body:JSON.stringify({title:'🎙 Sounsouni Bambara AI — boutons de la page',body:'Ne pas fermer : les boutons de la page bambara-ai écrivent ici (lancer, essai, arreter).',labels:['bambara-ai']})});
+    if(!r.ok)throw new Error('création de la demande refusée ('+r.status+')');n=(await r.json()).number;}
+  try{localStorage.setItem('ss_asr_n',n)}catch(e){}return n;
+}
+let attente=0;
+async function cmd(mot){
+  if(!tok()){$e('jeton').style.display='block';$e('etat').textContent='Il faut d\'abord le jeton GitHub.';return}
+  if(mot==='arreter'&&!confirm('Arrêter l\'entraînement en cours ?'))return;
+  if(mot==='lancer'&&!confirm('Lancer un entraînement complet (4 à 5 heures) ?'))return;
+  $e('etat').textContent='⏳ Envoi de la commande…';
+  try{const n=await demande();
+    const r=await fetch(API+'/repos/'+RE+'/issues/'+n+'/comments',{method:'POST',headers:H(),body:JSON.stringify({body:mot})});
+    if(r.status===404||r.status===410){try{localStorage.removeItem('ss_asr_n')}catch(e){}return cmd(mot)}
+    if(!r.ok)throw new Error('GitHub a refusé ('+r.status+'). Vérifiez le jeton.');
+    $e('etat').textContent='✅ Commande envoyée. Le démarrage prend environ 1 minute…';attente=Date.now();setTimeout(etat,40000);
+  }catch(e){$e('etat').textContent='❌ '+e.message}
+}
+const ETAPES={queued:'en attente d\'un ordinateur',in_progress:'en cours',waiting:'en attente'};
+function duree(a,b){const m=Math.round(((b?new Date(b):new Date())-new Date(a))/60000);return m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0')}
+let minuteur;
+async function etat(){
+  clearTimeout(minuteur);
+  try{const d=await fetch(API+'/repos/'+RE+'/actions/workflows/'+WF+'/runs?per_page=1&_='+Date.now(),{headers:H()}).then(r=>r.json());
+    const run=(d.workflow_runs||[])[0];let t,enCours=false;
+    if(!run)t='Aucun entraînement encore. Le prochain part tout seul cette nuit (00 h 17).';
+    else if(run.status!=='completed'){enCours=true;
+      const j=await fetch(run.jobs_url,{headers:H()}).then(r=>r.json()).catch(()=>({}));
+      const job=(j.jobs||[]).find(x=>x.status==='in_progress')||(j.jobs||[]).find(x=>x.status!=='completed');
+      const st=job&&(job.steps||[]).find(x=>x.status==='in_progress');
+      t='🟠 <b>'+(ETAPES[run.status]||'en cours')+'</b> depuis '+duree(run.run_started_at||run.created_at)+(st?' — étape : '+st.name:(job?' — '+job.name:''));}
+    else{const ok=run.conclusion==='success',stop=run.conclusion==='cancelled';
+      t=(ok?'🟢 Dernier entraînement réussi':stop?'⚪ Dernier entraînement arrêté':'🔴 Dernier entraînement en erreur')+' — '+new Date(run.created_at).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'})+' ('+duree(run.run_started_at||run.created_at,run.updated_at)+')';}
+    if(run)t+=' · <a href="'+run.html_url+'" target="_blank">détail</a>';
+    if(!tok())t+='<br><span class="ko">Pour les boutons, il faut le jeton GitHub (🔑 ci-dessous).</span>';
+    $e('etat').innerHTML=t;$e('b-lancer').disabled=$e('b-essai').disabled=enCours;$e('b-stop').disabled=!enCours;
+    const vient=attente&&Date.now()-attente<300000&&!enCours;
+    minuteur=setTimeout(etat,enCours||vient?30000:300000);
+  }catch(e){$e('etat').textContent='État illisible pour le moment.';minuteur=setTimeout(etat,120000)}
+}
+etat();
+</script>
 <script>
 const pc = x => (x * 100).toFixed(1).replace('.', ',') + ' %';
 const meilleur = r => r.garde ? r.apres : r.avant;

@@ -1,0 +1,28 @@
+name: Sounsouni Bambara AI (boutons de la page)
+# Les boutons de la page bambara-ai/ écrivent un mot sur la demande « 🎙 Sounsouni Bambara AI » (étiquette bambara-ai) :
+# « lancer » = entraînement complet, « essai » = essai rapide (~30 min), « arreter » = arrête ce qui tourne.
+on:
+  issue_comment: { types: [created] }
+permissions: { actions: write, issues: write }
+jobs:
+  bouton:
+    if: contains(github.event.issue.labels.*.name, 'bambara-ai') && contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          CORPS: ${{ github.event.comment.body }}
+          R: ${{ github.repository }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          MOT=$(printf '%s' "$CORPS" | head -1 | tr -d '\r' | awk '{print $1}')
+          case "$MOT" in
+            lancer) gh workflow run asr-nuit.yml -R "$R" && M="▶️ Entraînement complet lancé (4 à 5 heures). Suivez-le sur la page.";;
+            essai)  gh workflow run asr-nuit.yml -R "$R" -f morceaux=1 -f epoques=1 -f budget=15 && M="🧪 Essai rapide lancé (environ 30 minutes).";;
+            arreter)
+              K=0; for id in $(gh api "repos/$R/actions/workflows/asr-nuit.yml/runs?per_page=20" --jq '.workflow_runs[] | select(.status!="completed") | .id'); do
+                gh api -X POST "repos/$R/actions/runs/$id/cancel" > /dev/null && K=$((K+1)); done
+              if [ "$K" = 0 ]; then M="⏹ Rien n'était en cours."; else M="⏹ Entraînement arrêté."; fi;;
+            *) exit 0;;
+          esac
+          gh api "repos/$R/issues/$N/comments" -f body="$M" > /dev/null
