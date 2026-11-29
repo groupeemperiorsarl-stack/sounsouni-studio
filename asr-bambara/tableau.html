@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sounsouni Bambara AI — résultats</title>
+<style>
+:root{--or:#ff6a00;--vert:#1f9d55;--rouge:#c0392b;--gris:#6b7280;--fond:#f6f4f0;--carte:#fff;--txt:#1d1d1f}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fond);color:var(--txt);overflow-x:hidden}
+header{background:#1d1d1f;color:#fff;padding:16px 16px 14px}header b{color:var(--or);letter-spacing:.5px}header p{margin:4px 0 0;color:#cfcfcf;font-size:13px}
+main{max-width:640px;margin:0 auto;padding:12px}
+.carte{background:var(--carte);border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+h2{font-size:15px;margin:0 0 10px}.petit{font-size:12.5px;color:var(--gris)}
+.grand{display:flex;gap:10px;flex-wrap:wrap}.chiffre{flex:1 1 140px;background:var(--fond);border-radius:10px;padding:10px}
+.chiffre .v{font-size:26px;font-weight:700}.chiffre .l{font-size:12.5px;color:var(--gris)}
+.ok{color:var(--vert)}.ko{color:var(--rouge)}.badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600}
+.badge.ok{background:#e5f4e4}.badge.ko{background:#fbebeb}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:7px 4px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}th{color:var(--gris);font-weight:600}
+svg{width:100%;height:auto;display:block}.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--gris);margin-top:6px}.leg i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
+.vide{text-align:center;color:var(--gris);padding:24px 8px}
+</style></head><body>
+<header><b>SOUNSOUNI BAMBARA AI</b><p>Reconnaissance de la voix en bambara — entraînement automatique chaque nuit</p></header>
+<main>
+<div id="app"><div class="carte vide">Chargement…</div></div>
+<div class="carte petit">Comment lire : on compte les <b>mots faux</b> sur des phrases que le modèle n'a jamais entendues. Plus le chiffre est <b>bas</b>, mieux c'est.
+« Vraie parole » = voix réelles de Maliens ; « Commerce » = phrases de vente lues par une voix artificielle, gardées pour l'examen.
+Une nouvelle version n'est gardée que si elle fait moins de fautes. Basé sur Soloni de RobotsMali (licence CC-BY 4.0).</div>
+</main>
+<script>
+const pc = x => (x * 100).toFixed(1).replace('.', ',') + ' %';
+const meilleur = r => r.garde ? r.apres : r.avant;
+function courbe(R) {
+  const W = 600, H = 220, g = 34, d = 10, h = 16, b = 26;
+  const S = [['parole', '#ff6a00', 'Vraie parole'], ['commerce', '#2563eb', 'Commerce']].filter(([k]) => R.some(r => meilleur(r)[k]));
+  const vals = R.flatMap(r => S.map(([k]) => meilleur(r)[k] && meilleur(r)[k].mots).filter(v => v != null));
+  if (!vals.length) return '';
+  let lo = Math.max(0, Math.min(...vals) - 0.05), hi = Math.min(1, Math.max(...vals) + 0.05);
+  const X = i => g + (R.length < 2 ? (W - g - d) / 2 : i * (W - g - d) / (R.length - 1)), Y = v => h + (hi - v) / (hi - lo) * (H - h - b);
+  let s = `<svg viewBox="0 0 ${W} ${H}">`;
+  for (let k = 0; k <= 4; k++) { const v = lo + (hi - lo) * k / 4; s += `<line x1="${g}" x2="${W - d}" y1="${Y(v)}" y2="${Y(v)}" stroke="#eee"/><text x="${g - 4}" y="${Y(v) + 4}" font-size="11" text-anchor="end" fill="#888">${Math.round(v * 100)}%</text>`; }
+  R.forEach((r, i) => { if (R.length <= 8 || i % Math.ceil(R.length / 8) == 0) s += `<text x="${X(i)}" y="${H - 8}" font-size="11" text-anchor="middle" fill="#888">${r.jour.slice(5)}</text>`; });
+  for (const [k, c] of S) {
+    const P = R.map((r, i) => meilleur(r)[k] ? [X(i), Y(meilleur(r)[k].mots)] : null).filter(Boolean);
+    s += `<polyline fill="none" stroke="${c}" stroke-width="2.5" points="${P.map(p => p.join(',')).join(' ')}"/>` + P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="${c}"/>`).join('');
+  }
+  return s + '</svg><div class="leg">' + S.map(([, c, l]) => `<span><i style="background:${c}"></i>${l}</span>`).join('') + '</div>';
+}
+fetch('resultats.json?' + Date.now()).then(r => r.json()).then(R => {
+  const app = document.getElementById('app');
+  if (!R.length) { app.innerHTML = '<div class="carte vide">Pas encore de résultat.<br>Le premier entraînement tourne la nuit prochaine (vers 1 h du matin).</div>'; return; }
+  const der = R[R.length - 1], dep = R[0].avant, m = meilleur(der);
+  const gain = (dep.parole.mots - m.parole.mots);
+  let h = `<div class="carte"><h2>Dernière nuit : ${der.jour} <span class="badge ${der.garde ? 'ok' : 'ko'}">${der.garde ? 'nouvelle version gardée' : 'pas mieux, ancienne gardée'}</span></h2>
+  <div class="grand"><div class="chiffre"><div class="v">${pc(m.parole.mots)}</div><div class="l">mots faux — vraie parole</div></div>`
+  + (m.commerce ? `<div class="chiffre"><div class="v">${pc(m.commerce.mots)}</div><div class="l">mots faux — commerce</div></div>` : '')
+  + `<div class="chiffre"><div class="v ${gain > 0 ? 'ok' : ''}">${gain > 0 ? '−' : ''}${(Math.abs(gain) * 100).toFixed(1).replace('.', ',')} pt</div><div class="l">depuis le début (vraie parole, départ ${pc(dep.parole.mots)})</div></div></div>`
+  + (der.r2 ? '' : '<p class="petit ko">Clés R2 absentes : le modèle n\'a pas été rangé. Ajouter R2_ACCESS_KEY_ID et R2_SECRET_ACCESS_KEY dans les secrets GitHub.</p>')
+  + `<p class="petit">Données de la nuit : ${der.donnees.parole ?? '?'} phrases de vraie parole, ${der.donnees.commerce ?? 0} phrases du commerce, ${der.donnees.heures ?? '?'} h d'entraînement${der.duree_min ? ', ' + der.duree_min + ' min de calcul' : ''}.</p></div>`;
+  h += `<div class="carte"><h2>Évolution (meilleure version chaque jour)</h2>${courbe(R)}</div>`;
+  h += `<div class="carte"><h2>Toutes les nuits</h2><table><tr><th>Nuit</th><th>Vraie parole</th><th>Commerce</th><th></th></tr>` +
+    R.slice().reverse().map(r => `<tr><td>${r.jour}</td><td>${pc(r.avant.parole.mots)} → <b>${pc(r.apres.parole.mots)}</b></td><td>${r.apres.commerce ? pc(r.avant.commerce.mots) + ' → <b>' + pc(r.apres.commerce.mots) + '</b>' : '—'}</td><td>${r.garde ? '<span class="ok">✔</span>' : '<span class="ko">✖</span>'}</td></tr>`).join('') + '</table></div>';
+  app.innerHTML = h;
+}).catch(() => document.getElementById('app').innerHTML = '<div class="carte vide">Impossible de lire les résultats pour le moment.</div>');
+</script></body></html>
