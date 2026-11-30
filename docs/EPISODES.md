@@ -3529,7 +3529,7 @@ PLAN: objet téléphone
 PENSÉE BAKARY (choc · regarde: téléphone)
 {choc} La vidéo de Moussa… Karim dit au téléphone dans sa voiture qu'une fois mon kiosque rasé, il va raser l'atelier d'Awa et la cabine de Fatim !
 
-PENSÉE AWA (surpris · regarde: téléphone)
+AWA (surpris · regarde: téléphone · voix: normal)
 Il veut raser mon atelier… {furieux} Le travail de toute ma vie ?!
 
 PLAN: large [Bakary debout, Modibo sur le banc, Karim debout, Awa debout, Fatim debout]
@@ -3587,7 +3587,7 @@ KARIM (colere · regarde: Awa · voix: crie)
 [BRUITAGE: moteur]
 
 DÉCOR: KIOSQUE · soir · ambiance: grillons
-PLAN: large [Bakary debout, Awa debout, Modibo sur le banc, Diasabi au grill, Fatim debout, Kadi sur le banc]
+PLAN: large [Bakary debout, Awa debout, Modibo sur le banc, Diasabi au grill, Fatim debout, Kadi sur le banc, Moussa debout]
 [MUSIQUE: romantique]
 
 AWA (tendre · regarde: Bakary · voix: chuchote)
@@ -3618,10 +3618,10 @@ DIASABI (gene · regarde: Modibo · voix: normal)
 {sourire} Bon… deux brochettes par personne ! Faut pas exagérer non plus, Van !
 
 [BRUITAGE: moto]
-PLAN: large [Bakary debout, Awa debout, Seydou debout]
+PLAN: large [Bakary debout, Awa debout, Modibo sur le banc, Diasabi au grill, Fatim debout, Kadi sur le banc, Moussa debout, Seydou debout, [Seydou, gâteau]]
 
 SEYDOU (grand_sourire · regarde: Bakary · voix: crie)
-{grand_sourire} Livraison Sounsouni pour le héros du quartier ! Un grand gâteau commandé spécialement pour fêter le kiosque !
+{grand_sourire} I ni tché ! Livraison Sounsouni pour le héros du quartier ! Un grand gâteau commandé spécialement pour fêter le kiosque !
 
 BAKARY (surpris · regarde: Seydou · voix: normal)
 {surpris} Un gâteau ? Mais qui a fait cette commande sur Sounsouni ?
