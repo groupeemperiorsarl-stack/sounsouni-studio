@@ -266,7 +266,7 @@ def draw(s, lt):
         line = s['line']; gfx.subtitle(fr, s['who'], line['text'], lt - s.get('lead', 0) + 0.1, True, duree=s['dur'] - s.get('lead', 0))
         return fr
     if k == 'phonecall':
-        fr = background(s, lt, blur=8); paste(fr, gfx.phone_with(gfx.call_screen(gfx.nom(s['who']))), 540, 1100, 1.0, 1.1)
+        fr = background(s, lt, blur=8); paste(fr, gfx.phone_with(gfx.call_screen(s.get('appel') or gfx.nom(s['who']))), 540, 1100, 1.0, 1.1)
         line = s['line']; gfx.subtitle(fr, s['who'], line['text'], lt - s['lead'] + 0.1, duree=s['dur'] - s['lead']); return fr
     # plans avec personnages
     acts = s.get('actors', []); line = s.get('line'); lead = s.get('lead', 0)
@@ -329,7 +329,7 @@ def render_segment(args):
         ff.stdin.write(fr.tobytes())
         if n % 300 == 299: pose_img.cache_clear(); decor.cache_clear()
     ff.stdin.close(); ff.wait(); return out
-RENDU_VERSION = 'bulles-sans-tete-1+gifle3+scenes+sol-groupe2+boutons'   # à changer quand le dessin change (bulles, effets…) : les anciens morceaux de 12 s sont alors refaits
+RENDU_VERSION = 'bulles-sans-tete-1+gifle3+scenes+sol-groupe2+boutons+appel'   # à changer quand le dessin change (bulles, effets…) : les anciens morceaux de 12 s sont alors refaits
 def seg_hash(shots, a, b):
     """Empreinte d'un morceau (a → b images) : les plans qui le touchent (+ taille des voix). Inchangée = morceau gardé."""
     import hashlib

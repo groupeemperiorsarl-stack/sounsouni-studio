@@ -524,6 +524,8 @@ def build(meta, events, log=print, choix=None, variantes=False):
                 # pensée juste après un écran de téléphone : l'écran reste, la tête du personnage pense dans une bulle (demande d'Issa)
                 sh['kind'] = 'pensee_ecran'; sh['text'] = last_shot['text']
                 sh['tete'] = pick(who, ['pensif'] + emo[:1], 'buste', stage.post(who), need_mouth=False) or pick(who, [], None, None)
+            elif who == 'VOIX_OFF' and 'telephone' in e.get('voice', '') and not ending:   # voix mystérieuse au téléphone avant la fin (ép. 33) : écran d'appel « Numéro masqué », jamais l'écran de fin
+                sh['kind'] = 'phonecall'; sh['appel'] = 'Numéro masqué'
             elif who == 'VOIX_OFF' or ending:
                 sh['kind'] = 'endline'
             elif not any(p['char'] == who for p in POSES.values()):   # personnage sans aucune image (nouveau, ou « voix seulement ») : sa voix hors champ, on voit ceux qui l'écoutent ; jamais d'arrêt de la fabrication
@@ -531,7 +533,7 @@ def build(meta, events, log=print, choix=None, variantes=False):
                 sh['actors'] = wide_layout(stage, autres, moods) if autres else []; sh['hors_champ'] = True
                 if not autres: sh['kind'] = 'pensee_ecran' if last_shot and last_shot['kind'] == 'screen' else sh['kind']
                 MANQUES.add((who, 'personnage sans image', 'debout'))
-            elif 'telephone' in e.get('voice', ''):   # au téléphone = il est ailleurs : on voit l'écran d'appel, jamais lui dans le décor
+            elif 'telephone' in e.get('voice', '') and who not in stage.ici():   # au téléphone et absent du décor = il est ailleurs (présent : on le voit parler dans son téléphone, ép. 33) : on voit l'écran d'appel, jamais lui dans le décor
                 sh['kind'] = 'phonecall'
             else:
                 mode = plan['kind'] if plan else 'gros'
