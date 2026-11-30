@@ -1,0 +1,180 @@
+TITRE: Les Plans de Bakary – Épisode 33 : Le bouton
+
+DÉCOR: KIOSQUE · après-midi · ambiance: rue calme
+PLAN: large [Bakary debout, Modibo sur le banc, Diasabi au grill, Karim debout, Awa debout, Fatim debout, Kadi sur le banc]
+[MUSIQUE: suspense]
+
+PLAN: gros [Bakary debout, téléphone]
+[BRUITAGE: bip]
+
+PLAN: objet téléphone
+[ÉCRAN 4 s: Sounsouni · Offre de Karim Holding : 50 000 000 FCFA · Temps restant : 00:00:10 · [Accepter l'offre] [Refuser l'offre]]
+
+PENSÉE BAKARY (panique · regarde: téléphone)
+Dix secondes… {sueur} Mon doigt tremble juste au-dessus du bouton. Cinquante millions de francs… Toute une vie de travail à faire le thé…
+
+KARIM (grand_sourire · regarde: Bakary · voix: vite)
+{grand_sourire} Cinq secondes, Bakary ! Appuie sur « Accepter » ! Deviens enfin un homme riche et respecté !
+
+AWA (froide · regarde: Bakary · voix: chuchote)
+{yeux_plisses} Bakary… si tu vends ce kiosque à cet homme, ne me regarde plus jamais dans les yeux. Ne fais pas ça.
+
+FATIM (inquiet · regarde: Bakary · voix: chuchote)
+Bakary, réfléchis bien… L'argent facile brûle les mains, mais la honte reste toute la vie.
+
+MODIBO (serieux · regarde: Bakary · voix: lentement)
+{se_penche} Bakarin… ne laisse pas cet homme décider de ta valeur avec ses billets de banque.
+
+DIASABI (panique · regarde: Karim · voix: crie)
+{sueur} Mais cinquante millions, c'est cinquante millions ! À Bobo, on dit…
+
+KARIM (colere · regarde: Diasabi · voix: crie)
+Tais-toi, le cuisinier ! Bakary, deux secondes ! Clique tout de suite !
+
+[BRUITAGE: pas]
+PLAN: 3 s · large [Bakary debout, Modibo sur le banc, Diasabi au grill, Karim debout, Awa debout, Fatim debout, Kadi sur le banc, Moussa court] · {SCÈNE: Moussa arrive en courant à toute vitesse dans la rue, agitant son téléphone au-dessus de sa tête en criant}
+
+MOUSSA (panique · regarde: Bakary · voix: crie)
+{sueur} Kôrôbalé wou ! Arrête tout ! Ne touche à rien, Bakary ! Ne clique surtout pas !
+
+BAKARY (surpris · regarde: Moussa · voix: crie)
+{surpris} Moussa ?! Qu'est-ce qu'il y a encore ?! Tu cours comme si la rue entière brûlait !
+
+MOUSSA (panique · regarde: Bakary · voix: essoufflé)
+{bombe_torse} J'ai filmé Karim la nuit où on l'a suivi en moto ! Regardez tous cette vidéo avant de prendre une décision !
+
+PLAN: gros [Moussa debout, téléphone]
+[BRUITAGE: clic]
+
+PLAN: objet téléphone
+[ÉCRAN 5 s: Vidéo Moussa · Karim dans sa voiture, la nuit : « Une fois le kiosque rasé, l'atelier d'Awa et la cabine de Fatim suivront ! On va tout raser ! »]
+
+PENSÉE BAKARY (choc · regarde: téléphone)
+{choc} La vidéo de Moussa… Karim dit au téléphone dans sa voiture qu'une fois mon kiosque rasé, il va raser l'atelier d'Awa et la cabine de Fatim !
+
+PENSÉE AWA (surpris · regarde: téléphone)
+Il veut raser mon atelier… {furieux} Le travail de toute ma vie ?!
+
+PLAN: large [Bakary debout, Modibo sur le banc, Karim debout, Awa debout, Fatim debout]
+
+AWA (furieux · regarde: Karim · voix: crie)
+QUOI ?! Raser mon atelier d'amour ?! Karim, tu es un serpent venimeux en costume !
+
+FATIM (colere · regarde: Karim · voix: crie)
+{colere} Et ma cabine de crédit ?! Tu oses planifier de tout détruire dans notre dos ?! Tu voulais nous diviser pour mieux nous balayer !
+
+KARIM (panique · regarde: téléphone · voix: vite)
+{sueur} Ce… ce n'est qu'un montage ! C'est une fausse vidéo fabriquée par ce gamin ! C'est archi faux !
+
+MODIBO (sage · regarde: Karim · voix: lentement)
+{avance} La caméra de Moussa ne ment jamais, Karim. Tu voulais isoler Bakary avec tes millions pour ensuite détruire tout notre quartier sans résistance !
+
+DIASABI (colere · regarde: Karim · voix: crie)
+{bombe_torse} À Bobo, on dit : le loup qui s'habille en mouton finit toujours par se faire démasquer par le berger !
+
+BAKARY (determine · regarde: Karim · voix: lentement)
+{avance} Tu croyais que ton argent pouvait acheter mon honneur et me faire trahir mes amis ? Tu t'es trompé de porte, Karim.
+
+PLAN: gros [Bakary debout, téléphone]
+[BRUITAGE: clic]
+
+PLAN: objet téléphone
+[ÉCRAN 4 s: Sounsouni · Offre de Karim Holding · [REFUSER L'OFFRE]]
+[BRUITAGE: bip]
+[ÉCRAN 3 s: Sounsouni · Offre refusée avec succès ✖]
+
+PENSÉE BAKARY (victoire · regarde: téléphone)
+J'ai appuyé sur « Refuser ». {grand_sourire} L'offre de cinquante millions est annulée pour toujours !
+
+PLAN: large [Bakary debout, Modibo sur le banc, Diasabi au grill, Karim debout, Awa debout, Fatim debout, Kadi sur le banc, Moussa debout]
+[MUSIQUE: action]
+
+BAKARY (determine · regarde: Karim · voix: crie)
+{bombe_torse} Mon kiosque n'est pas à vendre ! Le quartier n'est pas à vendre ! Ni l'atelier d'Awa, ni la cabine de Fatim ! Reprends tes millions et sors d'ici !
+
+[BRUITAGE: applaudissements]
+[BRUITAGE: cris de joie]
+[RÉACTION MODIBO: victoire]
+[RÉACTION DIASABI: bras_ouverts]
+[RÉACTION MOUSSA: grand_sourire]
+
+DIASABI (joie · regarde: Bakary · voix: crie)
+{bras_ouverts} Victoire ! À Bobo, on dit : un vrai chef ne vend pas la maison de sa famille pour remplir sa poche !
+
+KARIM (furieux · regarde: Bakary · voix: crie)
+{furieux} Tu es un imbécile, vendeur de thé ! Tu viens de refuser cinquante millions de francs ! Tu vas finir ta vie à balayer du charbon !
+
+KARIM (colere · regarde: Awa · voix: crie)
+{pointe} Et vous tous, vous croyez avoir gagné ? Vous allez tous le regretter ! Très amèrement ! Je reviendrai et vous n'aurez plus un centime !
+[BRUITAGE: porte qui claque]
+[BRUITAGE: moteur]
+
+DÉCOR: KIOSQUE · soir · ambiance: grillons
+PLAN: large [Bakary debout, Awa debout, Modibo sur le banc, Diasabi au grill, Fatim debout, Kadi sur le banc]
+[MUSIQUE: romantique]
+
+AWA (tendre · regarde: Bakary · voix: chuchote)
+{sourire} Vendeur de thé… {rougit} pour une fois dans ta vie, tu as fait preuve d'un peu de cervelle et de courage.
+
+BAKARY (sourire · regarde: Awa · voix: chuchote)
+{grand_sourire} Tu vois, Awa… ton atelier est en sécurité. Je ne vendrai jamais ce qui te protège.
+
+AWA (taquin · regarde: Bakary · voix: normal)
+{sourire_malin} Merci… Mais ne t'habitue pas trop aux compliments ! Demain matin, ton thé sera toujours trop sucré et tes théières mal lavées !
+[RÉACTION BAKARY: rire]
+
+FATIM (sourire · regarde: Bakary · voix: normal)
+{sourire} Merci Bakary. Tu es vraiment un homme bien. Tu as pensé à nous avant d'écouter la cupidité.
+
+KADI (sage · regarde: Bakary · voix: lentement)
+{hoche_tete} Qu'Allah bénisse ton commerce, mon fils. Tu as choisi la dignité et la famille du quartier. L'argent part, mais le respect demeure.
+
+DIASABI (fier · regarde: Kadi · voix: crie)
+{bombe_torse} Et pour fêter cette grande victoire, le grand coach de Bobo offre des brochettes chaudes à tout le monde ! C'est la fête au kiosque !
+
+MODIBO (taquin · regarde: Diasabi · voix: normal)
+{sourire} Des brochettes gratuites venant de Diasabi ? Mais dites-moi, est-ce que le ciel va tomber sur notre tête ce soir ?
+[RÉACTION DIASABI: gene]
+[BRUITAGE: rires de foule]
+
+DIASABI (gene · regarde: Modibo · voix: normal)
+{sourire} Bon… deux brochettes par personne ! Faut pas exagérer non plus, Van !
+
+[BRUITAGE: moto]
+PLAN: large [Bakary debout, Awa debout, Seydou debout]
+
+SEYDOU (grand_sourire · regarde: Bakary · voix: crie)
+{grand_sourire} Livraison Sounsouni pour le héros du quartier ! Un grand gâteau commandé spécialement pour fêter le kiosque !
+
+BAKARY (surpris · regarde: Seydou · voix: normal)
+{surpris} Un gâteau ? Mais qui a fait cette commande sur Sounsouni ?
+
+SEYDOU (sourire · regarde: Kadi · voix: normal)
+{sourire} C'est Tantie Kadi en personne ! Elle a cliqué sur son téléphone pour commander le plus beau gâteau de la pâtisserie !
+
+BAKARY (emerveille · regarde: Seydou · voix: normal)
+{grand_sourire} Merci Seydou ! Merci Tantie Kadi ! Sounsouni rassemble toujours la famille et les vrais amis !
+
+DÉCOR: RUE · nuit · ambiance: circulation
+PLAN: objet voiture de Karim
+[MUSIQUE: suspense]
+
+PLAN: gros [Karim assis, téléphone]
+
+KARIM (colere · regarde: téléphone · voix: au téléphone)
+Allô ? C'est Karim. {colere} Le plan A a totalement échoué. Le vendeur de thé a refusé les cinquante millions devant tout le quartier.
+
+VOIX_OFF (froide · voix: au téléphone)
+Alors passe immédiatement au plan B. Déclenche l'opération contre leur quartier dès demain matin. Pas de pitié.
+
+KARIM (sourire_malin · regarde: loin · voix: au téléphone)
+{sourire_malin} Bien compris. Ils vont voir ce qu'il en coûte de défier la holding. Demain, ce quartier commence son cauchemar.
+[BRUITAGE: tonnerre]
+
+FIN:
+[ÉCRAN: À suivre…]
+VOIX_OFF (chaleureuse)
+Sur Sounsouni, la solidarité d'un quartier est plus forte que toutes les attaques. Retrouvez vos commerces préférés sur Android, et bientôt sur iPhone.
+VOIX_OFF (lentement)
+Pour télécharger l'application Sounsouni, rendez-vous sur le site sounsouni.pro.
+[ÉCRAN FIN: logo · sounsouni.pro · Android · iPhone bientôt]
