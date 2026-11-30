@@ -2,16 +2,100 @@
  "1": {
   "sig": "|Les Plans de Bakary – Épisode 33 : Le bouton#1"
  },
+ "11": {
+  "poses": {
+   "MOUSSA": "mou_colere"
+  },
+  "sig": "MOUSSA|Kôrôbalé wou ! Arrête tout ! Ne touche à rien, Bakary ! Ne c#0"
+ },
+ "12": {
+  "poses": {
+   "BAKARY": "bak_mains_levees"
+  },
+  "sig": "BAKARY|Moussa ?! Qu'est-ce qu'il y a encore ?! Tu cours comme si la#0"
+ },
+ "13": {
+  "poses": {
+   "MOUSSA": "mou_colere"
+  },
+  "sig": "MOUSSA|J'ai filmé Karim la nuit où on l'a suivi en moto ! Regardez #0"
+ },
  "16": {
   "sig": "AWA|Il veut raser mon atelier… Le travail de toute ma vie ?!#0"
  },
+ "23": {
+  "poses": {
+   "BAKARY": "bak_determine"
+  },
+  "sig": "BAKARY|Tu croyais que ton argent pouvait acheter mon honneur et me #0"
+ },
+ "28": {
+  "poses": {
+   "BAKARY": "bak_determine"
+  },
+  "sig": "BAKARY|Mon kiosque n'est pas à vendre ! Le quartier n'est pas à ven#0"
+ },
  "31": {
   "sig": "BAKARY|Mon kiosque n'est pas à vendre ! Le quartier n'est pas à ven#3"
+ },
+ "32": {
+  "poses": {
+   "DIASABI": "dia_joie"
+  },
+  "sig": "DIASABI|Victoire ! À Bobo, on dit : un vrai chef ne vend pas la mais#0"
+ },
+ "36": {
+  "poses": {
+   "AWA": "awa_v_tour_702324_01"
+  },
+  "sig": "AWA|Vendeur de thé… pour une fois dans ta vie, tu as fait preuve#0"
+ },
+ "37": {
+  "poses": {
+   "BAKARY": "bak_v_tour_650014_01"
+  },
+  "sig": "BAKARY|Tu vois, Awa… ton atelier est en sécurité. Je ne vendrai jam#0"
+ },
+ "41": {
+  "poses": {
+   "KADI": "kadi_banc_the"
+  },
+  "sig": "KADI|Qu'Allah bénisse ton commerce, mon fils. Tu as choisi la dig#0"
+ },
+ "42": {
+  "poses": {
+   "DIASABI": "dia_doigt"
+  },
+  "sig": "DIASABI|Et pour fêter cette grande victoire, le grand coach de Bobo #0"
+ },
+ "45": {
+  "poses": {
+   "DIASABI": "dia_main_coeur"
+  },
+  "sig": "DIASABI|Bon… deux brochettes par personne ! Faut pas exagérer non pl#0"
+ },
+ "48": {
+  "poses": {
+   "BAKARY": "bak_mains_levees"
+  },
+  "sig": "BAKARY|Un gâteau ? Mais qui a fait cette commande sur Sounsouni ?#0"
+ },
+ "50": {
+  "poses": {
+   "BAKARY": "bak_v_tour_650014_01"
+  },
+  "sig": "BAKARY|Merci Seydou ! Merci Tantie Kadi ! Sounsouni rassemble toujo#0"
  },
  "53": {
   "sig": "KARIM|Allô ? C'est Karim. Le plan A a totalement échoué. Le vendeu#0"
  },
  "55": {
   "sig": "KARIM|Bien compris. Ils vont voir ce qu'il en coûte de défier la h#0"
+ },
+ "6": {
+  "poses": {
+   "FATIM": "fat_triste"
+  },
+  "sig": "FATIM|Bakary, réfléchis bien… L'argent facile brûle les mains, mai#0"
  }
 }
