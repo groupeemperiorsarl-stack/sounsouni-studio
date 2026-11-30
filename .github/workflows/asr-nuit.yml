@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       morceaux: { description: 'Morceaux de vraie parole (1 morceau ≈ 1 h 15 à 2 h 30)', default: '14' }
-      epoques: { description: 'Passages sur les données', default: '1' }
+      epoques: { description: 'Passages sur les données', default: '2' }
       budget: { description: 'Minutes maximum d entraînement', default: '230' }
 concurrency: { group: asr-nuit, cancel-in-progress: false }
 permissions: { contents: write }
@@ -36,7 +36,7 @@ jobs:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       MORCEAUX: ${{ inputs.morceaux || '14' }}
-      EPOQUES: ${{ inputs.epoques || '1' }}
+      EPOQUES: ${{ inputs.epoques || '2' }}
       BUDGET_MIN: ${{ inputs.budget || '230' }}
     steps:
       - uses: actions/checkout@v4
