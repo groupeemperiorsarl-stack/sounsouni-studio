@@ -9193,6 +9193,97 @@
    "depart": "bak_assis2",
    "mouth_auto": true,
    "props_auto": {}
+  },
+  "kar_colere": {
+   "char": "KARIM",
+   "frame": "pied",
+   "posture": "debout",
+   "tags": [
+    "colere"
+   ],
+   "mouth": true,
+   "size": [
+    584,
+    1600
+   ],
+   "head_x": 0.455,
+   "props": [],
+   "genere": "gemini",
+   "depart": "kar_moqueur",
+   "mouth_auto": true
+  },
+  "kar_panique": {
+   "char": "KARIM",
+   "frame": "pied",
+   "posture": "debout",
+   "tags": [
+    "panique"
+   ],
+   "mouth": true,
+   "size": [
+    809,
+    1600
+   ],
+   "head_x": 0.412,
+   "props": [],
+   "genere": "gemini",
+   "depart": "kar_moqueur",
+   "mouth_auto": true
+  },
+  "kar_assis_colere": {
+   "char": "KARIM",
+   "frame": "pied",
+   "posture": "assis",
+   "tags": [
+    "colere",
+    "assis"
+   ],
+   "mouth": true,
+   "size": [
+    965,
+    1600
+   ],
+   "head_x": 0.468,
+   "props": [],
+   "genere": "gemini",
+   "depart": "kar_moqueur",
+   "mouth_auto": true
+  },
+  "fat_colere": {
+   "char": "FATIM",
+   "frame": "pied",
+   "posture": "debout",
+   "tags": [
+    "colere"
+   ],
+   "mouth": true,
+   "size": [
+    575,
+    1600
+   ],
+   "head_x": 0.43,
+   "props": [],
+   "genere": "gemini",
+   "depart": "fat_serieux",
+   "mouth_auto": true
+  },
+  "awa_taquin": {
+   "char": "AWA",
+   "frame": "pied",
+   "posture": "debout",
+   "tags": [
+    "taquin"
+   ],
+   "mouth": true,
+   "size": [
+    551,
+    1600
+   ],
+   "head_x": 0.503,
+   "props": [],
+   "genere": "gemini",
+   "depart": "awa_v_action_659144_01",
+   "mouth_auto": true
   }
  },
  "decors": {
@@ -9414,6 +9505,21 @@
     "MODIBO"
    ],
    "texte": "Awa et Tantie Kadi arrivent ensemble par la ruelle, Awa a le visage fermé et furieux après avoir entendu les éclats de voix",
+   "size": [
+    1080,
+    1935
+   ],
+   "genere": "gemini"
+  },
+  "moussa_arrive_en_courant_a_toute_vitesse_dans_la_rue_agitant_son_telephone_au_dessus_de_sa_tete_en_criant": {
+   "decor": "KIOSQUE",
+   "persos": [
+    "MOUSSA",
+    "BAKARY",
+    "MODIBO",
+    "DIASABI"
+   ],
+   "texte": "Moussa arrive en courant à toute vitesse dans la rue, agitant son téléphone au-dessus de sa tête en criant",
    "size": [
     1080,
     1935
