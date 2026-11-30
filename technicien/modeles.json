@@ -65,11 +65,11 @@
   }
  },
  "Groq gpt-oss-120b": {
-  "sessions": 8,
-  "reussies": 8,
+  "sessions": 9,
+  "reussies": 9,
   "pouces_haut": 0,
   "pouces_bas": 0,
-  "etapes": 32,
+  "etapes": 34,
   "themes": {}
  },
  "Cerebras gpt-oss-120b": {
