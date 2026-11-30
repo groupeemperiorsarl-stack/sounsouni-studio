@@ -1,0 +1,63 @@
+{
+ "resume": "L'histoire est prenante et bien rythmée, mais il y a une contradiction temporelle sur le compte à rebours de l'offre, des personnages oubliés dans un plan large et une salutation incorrecte à l'arrivée de Seydou. Les images n'ont pas pu être regardées (Gemini saturé) : relancez « relecture » plus tard.",
+ "problemes": [
+  {
+   "plan": 2,
+   "moment": "0:04",
+   "gravite": "fort",
+   "quoi": "L'écran affiche un compte à rebours de 10 secondes, mais Bakary refuse l'offre plus d'une minute après sans qu'elle n'ait expiré.",
+   "actions": [
+    {
+     "type": "script",
+     "ancien": "[ÉCRAN 4 s: Sounsouni · Offre de Karim Holding : 50 000 000 FCFA · Temps restant : 00:00:10 · [Accepter l'offre] [Refuser l'offre]]\n\nPENSÉE BAKARY (panique · regarde: téléphone)\nDix secondes… {sueur} Mon doigt tremble juste au-dessus du bouton. Cinquante millions de francs… Toute une vie de travail à faire le thé…",
+     "nouveau": "[ÉCRAN 4 s: Sounsouni · Offre de Karim Holding : 50 000 000 FCFA · Temps restant : 05:00 · [Accepter l'offre] [Refuser l'offre]]\n\nPENSÉE BAKARY (panique · regarde: téléphone)\nIl me presse… {sueur} Mon doigt tremble juste au-dessus du bouton. Cinquante millions de francs… Toute une vie de travail à faire le thé…",
+     "pourquoi": "Évite que l'offre soit techniquement expirée sur l'application pendant la dispute et la vidéo de Moussa."
+    }
+   ]
+  },
+  {
+   "plan": 17,
+   "moment": "1:18",
+   "gravite": "fort",
+   "quoi": "Moussa, Diasabi et Kadi disparaissent mystérieusement du plan large alors qu'ils sont présents au kiosque.",
+   "actions": [
+    {
+     "type": "script",
+     "ancien": "PLAN: large [Bakary debout, Modibo sur le banc, Karim debout, Awa debout, Fatim debout]",
+     "nouveau": "PLAN: large [Bakary debout, Modibo sur le banc, Diasabi au grill, Karim debout, Awa debout, Fatim debout, Kadi sur le banc, Moussa debout]",
+     "pourquoi": "Garde tout le groupe visible dans le plan large après l'arrivée en course de Moussa."
+    }
+   ]
+  },
+  {
+   "plan": 47,
+   "moment": "3:37",
+   "gravite": "moyen",
+   "quoi": "Seydou arrive devant tout le monde au kiosque en disant « I ni tché » au singulier au lieu de saluer l'assemblée.",
+   "actions": [
+    {
+     "type": "script",
+     "ancien": "SEYDOU (grand_sourire · regarde: Bakary · voix: crie)\n{grand_sourire} I ni tché ! Livraison Sounsouni pour le héros du quartier ! Un grand gâteau commandé spécialement pour fêter le kiosque !",
+     "nouveau": "SEYDOU (grand_sourire · regarde: Bakary · voix: crie)\n{grand_sourire} Aw ni tché ! Livraison Sounsouni pour le héros du quartier ! Un grand gâteau commandé spécialement pour fêter le kiosque !",
+     "pourquoi": "Respecte la règle de politesse en utilisant la salutation plurielle bambara devant le groupe."
+    }
+   ]
+  },
+  {
+   "plan": 18,
+   "moment": "1:20",
+   "gravite": "petit",
+   "quoi": "Awa répète sa stupeur deux fois de suite après avoir déjà réalisé ce que préparait Karim.",
+   "actions": [
+    {
+     "type": "script",
+     "ancien": "AWA (furieux · regarde: Karim · voix: crie)\nQUOI ?! Raser mon atelier d'amour ?! Karim, tu es un serpent venimeux en costume !",
+     "nouveau": "AWA (furieux · regarde: Karim · voix: crie)\n{furieux} Karim, tu es un serpent venimeux en costume !",
+     "pourquoi": "Supprime la répétition inutile puisque Awa a déjà réagi au plan précédent en regardant le téléphone."
+    }
+   ]
+  }
+ ],
+ "modele": "gemini-3.8-flash",
+ "date": "2026-11-30 16:08"
+}

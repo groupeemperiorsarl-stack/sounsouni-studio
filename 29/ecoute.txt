@@ -1,0 +1,53 @@
+ALERTES : aucune (rien d'anormal entendu).
+
+SON DE LA VIDÉO (4:33) : -12.6 LUFS (cible -14), crête -1.1 dBTP, écart de volume 4.6 LU.
+
+PAR SCÈNE (début-fin · décor · ambiance : volume, brillance, aigus « presence » 4-6 kHz par rapport aux autres scènes)
+- 0:00-3:53 · KIOSQUE · rue calme : -12.3 LUFS, brillance 1457 Hz, aigus -18.6 dB (+0 dB)
+- 3:53-4:33 · RUE · circulation : -14.2 LUFS, brillance 1447 Hz, aigus -18.6 dB (+0 dB)
+
+CE QUE L'OREILLE ENTEND (earshot timeline ; les étiquettes de sons sont des indices, les temps et niveaux sont des mesures)
+son.wav: 0:00.00-4:33.79 (273.8 s). Loudness -12.6 LUFS integrated, true peak -1.1 dBTP, LRA 4.6 LU; loudest 0:22.00-0:25.00 (-8.8 LUFS short-term). Beat grid: ~112 BPM (weak pulse, clarity 0.18, 510 beats). 8 section(s): 0:00.00-0:21.73 trap beat?, marimba; 0:21.73-1:18.62 funk music?, vocal chop | also: speech synthesizer (AST) | voice: voice-over narration; 1:18.62-1:57.37 inspirational corporate background music?, marimba; 1:57.37-2:23.35 chiptune video game music?, marimba; 2:23.35-2:49.87 inspirational corporate background music?, vocal chop; 2:49.87-3:13.83 inspirational corporate background music?, vocal chop. 1990 events (7.3/s); 20 tagged (13 ui, 4 foley, 3 voice; tags are hints). Strongest accents over a running bed: 1:04.69 +34 dB, 1:28.92 +32 dB, 0:23.57 +32 dB.
+
+SECTIONS
+  0:00.00-0:21.73  trap beat?, marimba  -12 LUFS
+  0:21.73-1:18.62  funk music?, vocal chop | also: speech synthesizer (AST) | voice: voice-over narration  -13 LUFS  [AST music 0.73, speech 0.75]
+  1:18.62-1:57.37  inspirational corporate background music?, marimba  -12 LUFS
+  1:57.37-2:23.35  chiptune video game music?, marimba  -13 LUFS
+  2:23.35-2:49.87  inspirational corporate background music?, vocal chop  -13 LUFS
+  2:49.87-3:13.83  inspirational corporate background music?, vocal chop  -11 LUFS
+  3:13.83-4:04.33  glitch hop music?, vocal chop | voice: voice-over narration  -13 LUFS  [AST music 0.72, speech 0.77]
+  4:04.33-4:33.79  inspirational corporate background music?, marimba | also: speech synthesizer (AST) | voice: voice-over narration  -14 LUFS  [AST music 0.71, speech 0.73]
+
+TRANSCRIPT   time  kind   what (CLAP tag / runner-up)                     peak  over bed  length  centroid  | sync
+== 0:00.00-0:21.73  trap beat?, marimba  (+145 untagged onsets, 6.7/s)
+ 0:10.67  FOLEY  bubble pop / glockenspiel note                   -4.3 dBFS   silent    70 ms  3.7 kHz
+== 0:21.73-1:18.62  funk music?, vocal chop | also: speech synthesizer (AST) | voice: voice-over narration  (+406 untagged onsets, 7.1/s)
+ 0:23.57  -      low onset                                        -1.5 dBFS +32.1 dB   377 ms   251 Hz  | strong accent (summary)
+ 0:24.19  UI     chat message pop / bubble pop                    -1.7 dBFS   silent    70 ms  3.4 kHz
+ 0:31.23  FOLEY  bubble pop / chat message pop                    -1.5 dBFS +22.1 dB   243 ms   461 Hz
+ 0:59.44  VOICE  short vocal sound / chat message pop             -5.2 dBFS   silent    90 ms   511 Hz
+ 1:04.69  -      high swell                                       -9.8 dBFS +33.6 dB    70 ms  6.3 kHz  | strong accent (summary)
+ 1:15.89  UI     chat message pop / spoken word                   -1.5 dBFS   silent   120 ms   370 Hz
+== 1:18.62-1:57.37  inspirational corporate background music?, marimba  (+292 untagged onsets, 7.5/s)
+ 1:20.90  UI     chat message pop / wooden block hit              -1.8 dBFS   silent    70 ms   409 Hz
+ 1:28.92  -      full swell                                       -2.2 dBFS +32.2 dB    60 ms   234 Hz  | strong accent (summary)
+ 1:31.33  UI     chat message pop / wooden block hit              -1.4 dBFS   silent    40 ms  1.2 kHz
+ 1:35.48  UI     chat message pop / breath                        -1.6 dBFS   silent   110 ms  1.3 kHz
+ 1:37.51  VOICE  speech (AST 0.70) / notification ding            -1.6 dBFS   silent    80 ms  6.5 kHz  [AST Speech 0.70]
+ 1:51.68  UI     chat message pop / bubble pop                    -9.0 dBFS   silent    50 ms  1.5 kHz
+ 1:52.38  UI     chat message pop / bubble pop                    -3.3 dBFS   silent    60 ms  6.0 kHz
+== 1:57.37-2:23.35  chiptune video game music?, marimba  (+201 untagged onsets, 7.7/s)
+== 2:23.35-2:49.87  inspirational corporate background music?, vocal chop  (+170 untagged onsets, 6.4/s)
+ 2:33.27  UI     chat message pop / spoken word                   -1.5 dBFS   silent    50 ms   436 Hz
+ 2:33.77  UI     chat message pop / spoken word                   -1.5 dBFS   silent    70 ms  7.7 kHz
+== 2:49.87-3:13.83  inspirational corporate background music?, vocal chop  (+169 untagged onsets, 7.1/s)
+ 2:51.27  FOLEY  bubble pop / chat message pop                    -1.5 dBFS   silent   100 ms   681 Hz
+== 3:13.83-4:04.33  glitch hop music?, vocal chop | voice: voice-over narration  (+360 untagged onsets, 7.1/s)
+ 3:14.71  UI     notification ding / glockenspiel note            -5.4 dBFS   silent    60 ms   340 Hz
+ 3:33.31  VOICE  breath / glockenspiel note                       -2.3 dBFS   silent  1000 ms    90 Hz
+ 3:35.61  UI     chat message pop / bubble pop                    -1.5 dBFS   silent    60 ms   547 Hz
+ 3:40.93  FOLEY  bubble pop / chat message pop                    -7.6 dBFS   silent    60 ms  7.7 kHz
+ 3:50.21  UI     chat message pop / short vocal sound             -7.6 dBFS   silent    60 ms  7.0 kHz
+== 4:04.33-4:33.79  inspirational corporate background music?, marimba | also: speech synthesizer (AST) | voice: voice-over narration  (+224 untagged onsets, 7.6/s)
+ 4:27.79  UI     chat message pop / spoken word                   -8.2 dBFS   silent    60 ms  5.0 kHz

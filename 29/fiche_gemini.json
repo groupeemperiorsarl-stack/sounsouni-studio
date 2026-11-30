@@ -1,0 +1,177 @@
+{
+ "items": [
+  {
+   "type": "scene_decor",
+   "perso": "moussa_arrive_en_courant_a_toute_vitesse_dans_la_rue_agitant_son_telephone_au_dessus_de_sa_tete_en_criant",
+   "decor": "KIOSQUE",
+   "persos": [
+    "MOUSSA",
+    "BAKARY",
+    "MODIBO",
+    "DIASABI"
+   ],
+   "texte": "Moussa arrive en courant à toute vitesse dans la rue, agitant son téléphone au-dessus de sa tête en criant",
+   "ou": [
+    "plan dans le décor"
+   ],
+   "n": 1,
+   "ref": null,
+   "fichier_ref": "ref_KIOSQUE.jpg",
+   "fichiers_ref": [
+    "ref_KIOSQUE.jpg",
+    "ref_mou_rire.jpg",
+    "ref_bak_debout.jpg",
+    "ref_mod_joie.jpg",
+    "ref_dia_neutre.jpg"
+   ]
+  },
+  {
+   "type": "pose",
+   "perso": "KARIM",
+   "posture": "debout",
+   "emo": "colere",
+   "tenue": "",
+   "ou": [
+    "episode_29 plan 9",
+    "episode_29 plan 18",
+    "episode_29 plan 34",
+    "image manquante",
+    "image manquante"
+   ],
+   "manque": true,
+   "n": 2,
+   "ref": "kar_moqueur",
+   "fichier_ref": "ref_kar_moqueur.jpg"
+  },
+  {
+   "type": "pose",
+   "perso": "FATIM",
+   "posture": "debout",
+   "emo": "colere",
+   "tenue": "",
+   "ou": [
+    "episode_29 plan 19",
+    "episode_29 plan 28",
+    "image manquante"
+   ],
+   "manque": true,
+   "n": 3,
+   "ref": "fat_serieux",
+   "fichier_ref": "ref_fat_serieux.jpg"
+  },
+  {
+   "type": "pose",
+   "perso": "KARIM",
+   "posture": "debout",
+   "emo": "panique",
+   "tenue": "",
+   "ou": [
+    "episode_29 plan 20",
+    "episode_29 plan 28",
+    "image manquante"
+   ],
+   "manque": true,
+   "n": 4,
+   "ref": "kar_moqueur",
+   "fichier_ref": "ref_kar_moqueur.jpg"
+  },
+  {
+   "type": "pose",
+   "perso": "AWA",
+   "posture": "debout",
+   "emo": "taquin",
+   "tenue": "",
+   "ou": [
+    "episode_29 plan 38",
+    "episode_29 plan 47",
+    "image manquante"
+   ],
+   "manque": true,
+   "n": 5,
+   "ref": "awa_v_action_659144_01",
+   "fichier_ref": "ref_awa_v_action_659144_01.jpg"
+  },
+  {
+   "type": "pose",
+   "perso": "KARIM",
+   "posture": "assis",
+   "emo": "colere",
+   "tenue": "",
+   "ou": [
+    "episode_29 plan 53",
+    "image manquante"
+   ],
+   "manque": true,
+   "n": 6,
+   "ref": "kar_moqueur",
+   "fichier_ref": "ref_kar_moqueur.jpg"
+  }
+ ],
+ "groupes": [
+  {
+   "items": [
+    2,
+    4,
+    6
+   ],
+   "fichier_ref": "ref_kar_moqueur.jpg",
+   "refs": null,
+   "g": 1,
+   "demande": "Garde exactement le même personnage que sur l'image jointe, Karim (homme au crâne rasé, barbe courte bien taillée, costume bleu marine avec pochette blanche, chemise blanche col ouvert, montre dorée, chaussures noires) : même visage, même coiffure, mêmes vêtements, mêmes couleurs, même style dessin animé 3D. Fais UNE seule image en format paysage qui montre ce personnage 3 fois, côte à côte sur une seule rangée, chacun en corps entier de la tête aux pieds, tous à la même taille, bien séparés les uns des autres (un espace vide entre eux), sur un fond gris clair uni, sans décor ni autre personnage, sans texte ni numéro. De gauche à droite : 1) debout, de trois-quarts, en colère, les sourcils froncés, bouche fermée ; 2) debout, de trois-quarts, paniqué, bouche fermée ; 3) assis sur un petit banc en bois, de trois-quarts, mains sur les genoux, en colère, les sourcils froncés. TRÈS IMPORTANT, les visages : ne dessine pas un nouveau personnage qui ressemble, recopie exactement CELUI de l'image jointe, comme une photo du même acteur : même forme de visage, même nez, mêmes yeux, même bouche, mêmes sourcils, même couleur de peau, même âge, même corpulence, même barbe ou barbiche (ni plus ni moins), même coiffure ; mêmes vêtements avec exactement les mêmes motifs et les mêmes couleurs de tissu. Seule l'expression du visage et la posture changent. Rendu : lumière douce et égale venant de face, sans ombre forte, sans contre-jour ni lumière colorée (l'image sera posée dans plusieurs décors) ; peau, yeux et tissus (bazin, pagne, broderies) bien détaillés, couleurs vives et naturelles, même finition que l'image jointe. À éviter absolument : doigts en trop ou en moins, mains fondues ou tordues, visage déformé, yeux qui louchent, bras ou jambes en trop, personnage coupé, texte, lettres, logo, filigrane.",
+   "joindre": [
+    "image_1.jpg"
+   ],
+   "titres": [
+    "Karim — debout, en colère",
+    "Karim — debout, paniqué",
+    "Karim — assis, en colère"
+   ]
+  },
+  {
+   "items": [
+    3,
+    5
+   ],
+   "fichier_ref": "ref_fat_serieux.jpg",
+   "refs": [
+    "ref_fat_serieux.jpg",
+    "ref_awa_v_action_659144_01.jpg"
+   ],
+   "g": 2,
+   "demande": "Images jointes, dans l'ordre : image 1 = Fatim (jeune femme, grand foulard rose fuchsia noué sur la tête, longues tresses, robe en pagne rose et blanc à motifs, bracelets de perles, boucles d'oreilles dorées, sandales) ; image 2 = Awa (jeune femme élégante, tresses relevées en chignon avec perles dorées, robe moulante en pagne vert, orange et jaune à grands motifs, créoles dorées, bracelets dorés, escarpins verts). Garde exactement chaque personnage comme sur son image : même visage, même coiffure, mêmes vêtements, mêmes couleurs, même style dessin animé 3D. Fais UNE seule image en format paysage avec 2 figures côte à côte sur une seule rangée, chacune en entier de la tête aux pieds, bien séparées les unes des autres (un espace vide entre elles), sur un fond gris clair uni, sans décor, sans texte ni numéro. De gauche à droite : 1) Fatim (image 1), debout, de trois-quarts, en colère, les sourcils froncés, bouche fermée, les mains vides ; 2) Awa (image 2), debout, de trois-quarts, taquine, un sourire en coin, bouche fermée, les mains vides. TRÈS IMPORTANT, les visages : ne dessine pas un nouveau personnage qui ressemble, recopie exactement CELUI de l'image jointe, comme une photo du même acteur : même forme de visage, même nez, mêmes yeux, même bouche, mêmes sourcils, même couleur de peau, même âge, même corpulence, même barbe ou barbiche (ni plus ni moins), même coiffure ; mêmes vêtements avec exactement les mêmes motifs et les mêmes couleurs de tissu. Seule l'expression du visage et la posture changent. Rendu : lumière douce et égale venant de face, sans ombre forte, sans contre-jour ni lumière colorée (l'image sera posée dans plusieurs décors) ; peau, yeux et tissus (bazin, pagne, broderies) bien détaillés, couleurs vives et naturelles, même finition que l'image jointe. À éviter absolument : doigts en trop ou en moins, mains fondues ou tordues, visage déformé, yeux qui louchent, bras ou jambes en trop, personnage coupé, texte, lettres, logo, filigrane.",
+   "joindre": [
+    "image_2_1.jpg",
+    "image_2_2.jpg"
+   ],
+   "titres": [
+    "Fatim — debout, en colère",
+    "Awa — debout, taquine"
+   ]
+  },
+  {
+   "g": 3,
+   "items": [
+    1
+   ],
+   "fichier_ref": "ref_KIOSQUE.jpg",
+   "demande": "Images jointes, dans l'ordre : image 1 = le décor (le lieu) ; image 2 = Moussa (jeune homme mince, petites dreadlocks courtes, t-shirt blanc ample, casque audio noir autour du cou, jean bleu clair, baskets blanches ; debout sur le sol, sans hoverboard) ; image 3 = Bakary (jeune homme mince, grand boubou en bazin bleu roi avec broderie dorée et beige sur la poitrine, pantalon bleu assorti, lunettes de soleil bleues posées sur la tête, petite barbiche, montre noire, sandales marron) ; image 4 = Modibo (jeune homme costaud, chemise ouverte en pagne orange et marron sur un débardeur blanc, jean bleu, casquette rouge portée à l'envers, baskets orange et blanc, montre en cuir) ; image 5 = Diasabi (homme très grand et très mince, long cou, cheveux très courts, grosses lèvres, chemise à carreaux verts aux manches retroussées, pantalon gris retroussé aux chevilles, sandales). Fais UNE seule image verticale (format 9:16, plein cadre) dans exactement le même lieu que l'image 1 et le même style dessin animé 3D, avec ces personnages dedans, chacun exactement comme sur son image (même visage, même coiffure, mêmes vêtements, mêmes couleurs). La scène : Moussa arrive en courant à toute vitesse dans la rue, agitant son téléphone au-dessus de sa tête en criant. Chaque personnage à la bonne taille selon sa distance (celui qui est loin est petit, au fond), les pieds bien posés sur le sol, les regards et les gestes bien lisibles. Aucun autre personnage, aucun texte. TRÈS IMPORTANT, les visages : ne dessine pas un nouveau personnage qui ressemble, recopie exactement CELUI de l'image jointe, comme une photo du même acteur : même forme de visage, même nez, mêmes yeux, même bouche, mêmes sourcils, même couleur de peau, même âge, même corpulence, même barbe ou barbiche (ni plus ni moins), même coiffure ; mêmes vêtements avec exactement les mêmes motifs et les mêmes couleurs de tissu. Seule l'expression du visage et la posture changent. À éviter absolument : doigts en trop ou en moins, mains fondues ou tordues, visage déformé, yeux qui louchent, bras ou jambes en trop, personnage coupé, texte, lettres, logo, filigrane.",
+   "refs": [
+    "ref_KIOSQUE.jpg",
+    "ref_mou_rire.jpg",
+    "ref_bak_debout.jpg",
+    "ref_mod_joie.jpg",
+    "ref_dia_neutre.jpg"
+   ],
+   "joindre": [
+    "image_3_1.jpg",
+    "image_3_2.jpg",
+    "image_3_3.jpg",
+    "image_3_4.jpg",
+    "image_3_5.jpg"
+   ],
+   "titres": [
+    "Plan dans le décor (Kiosque) : Moussa arrive en courant à toute vitesse dans la rue, agitant son téléphone au-dessus de s"
+   ]
+  }
+ ]
+}

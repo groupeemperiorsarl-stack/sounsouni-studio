@@ -1,0 +1,1596 @@
+[
+{
+"plan": 0,
+"debut": "0:00.0",
+"duree": 2.0,
+"type": "title",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "Les Plans de Bakary – Épisode 33 : Le bouton",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 1,
+"debut": "0:02.0",
+"duree": 2.4,
+"type": "wide",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "KADI",
+"pose": "kadi_banc_the",
+"x": 0.15,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "DIASABI",
+"pose": "dia_debout@--0",
+"x": 0.1,
+"taille": 0.53,
+"retourne": false
+},
+{
+"qui": "KARIM",
+"pose": "kar_moqueur@++0",
+"x": 0.3,
+"taille": 0.47,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_v_action_659144_01@--0",
+"x": 0.5,
+"taille": 0.45,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_explique@--0",
+"x": 0.84,
+"taille": 0.42,
+"retourne": true
+},
+{
+"qui": "BAKARY",
+"pose": "bak_main_tendue@--0",
+"x": 0.27,
+"taille": 0.56,
+"retourne": false
+},
+{
+"qui": "MODIBO",
+"pose": "mod_banc@--0",
+"x": 0.65,
+"taille": 0.47,
+"retourne": true
+}
+]
+},
+{
+"plan": 2,
+"debut": "0:04.4",
+"duree": 4.0,
+"type": "screen",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "Sounsouni · Offre de Karim Holding : 50 000 000 FCFA · Temps restant : 00:00:10 · [Accepter l'offre] [Refuser l'offre]",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 3,
+"debut": "0:08.4",
+"duree": 7.5,
+"type": "pensee_ecran",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "Dix secondes… Mon doigt tremble juste au-dessus du bouton. Cinquante millions de francs… Toute une vie de travail à faire le thé…",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 4,
+"debut": "0:15.9",
+"duree": 5.5,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "KARIM",
+"texte": "Cinq secondes, Bakary ! Appuie sur « Accepter » ! Deviens enfin un homme riche et respecté !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_sourire",
+"x": 0.68,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 5,
+"debut": "0:21.4",
+"duree": 8.8,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "AWA",
+"texte": "Bakary… si tu vends ce kiosque à cet homme, ne me regarde plus jamais dans les yeux. Ne fais pas ça.",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "AWA",
+"pose": "awa_bras_croises",
+"x": 0.48,
+"taille": 0.89,
+"retourne": true
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 6,
+"debut": "0:30.2",
+"duree": 4.4,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "FATIM",
+"texte": "Bakary, réfléchis bien… L'argent facile brûle les mains, mais la honte reste toute la vie.",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "FATIM",
+"pose": "fat_triste",
+"x": 0.73,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 7,
+"debut": "0:34.6",
+"duree": 4.4,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "MODIBO",
+"texte": "Bakarin… ne laisse pas cet homme décider de ta valeur avec ses billets de banque.",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "MODIBO",
+"pose": "mod_doigt",
+"x": 0.56,
+"taille": 0.89,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 8,
+"debut": "0:39.0",
+"duree": 4.9,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "DIASABI",
+"texte": "Mais cinquante millions, c'est cinquante millions ! À Bobo, on dit…",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "DIASABI",
+"pose": "dia_panique",
+"x": 0.35,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "KARIM",
+"pose": "kar_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 9,
+"debut": "0:43.8",
+"duree": 4.3,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "KARIM",
+"texte": "Tais-toi, le cuisinier ! Bakary, deux secondes ! Clique tout de suite !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_colere",
+"x": 0.7,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "DIASABI",
+"pose": "dia_dos",
+"x": -0.05,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 10,
+"debut": "0:48.2",
+"duree": 3.0,
+"type": "scene",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 11,
+"debut": "0:51.2",
+"duree": 4.2,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "MOUSSA",
+"texte": "Kôrôbalé wou ! Arrête tout ! Ne touche à rien, Bakary ! Ne clique surtout pas !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "MOUSSA",
+"pose": "mou_colere",
+"x": 0.6,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 12,
+"debut": "0:55.4",
+"duree": 4.7,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "Moussa ?! Qu'est-ce qu'il y a encore ?! Tu cours comme si la rue entière brûlait !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "BAKARY",
+"pose": "bak_mains_levees",
+"x": 0.35,
+"taille": 0.89,
+"retourne": false
+},
+{
+"qui": "MOUSSA",
+"pose": "mou_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 13,
+"debut": "1:00.1",
+"duree": 5.4,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "MOUSSA",
+"texte": "J'ai filmé Karim la nuit où on l'a suivi en moto ! Regardez tous cette vidéo avant de prendre une décision !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "MOUSSA",
+"pose": "mou_colere",
+"x": 0.6,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 14,
+"debut": "1:05.5",
+"duree": 5.0,
+"type": "screen",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "Vidéo Moussa · Karim dans sa voiture, la nuit : « Une fois le kiosque rasé, l'atelier d'Awa et la cabine de Fatim suivront ! On va tout raser ! »",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 15,
+"debut": "1:10.5",
+"duree": 7.7,
+"type": "pensee_ecran",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "La vidéo de Moussa… Karim dit au téléphone dans sa voiture qu'une fois mon kiosque rasé, il va raser l'atelier d'Awa et la cabine de Fatim !",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 16,
+"debut": "1:18.2",
+"duree": 4.8,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "AWA",
+"texte": "Il veut raser mon atelier… Le travail de toute ma vie ?!",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "AWA",
+"pose": "awa_pointe",
+"x": 0.59,
+"taille": 0.89,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 17,
+"debut": "1:23.0",
+"duree": 2.4,
+"type": "wide",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_colere@--0",
+"x": 0.13,
+"taille": 0.47,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_v_action_659144_01@--0",
+"x": 0.5,
+"taille": 0.45,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_pensive@--0",
+"x": 0.9,
+"taille": 0.42,
+"retourne": true
+},
+{
+"qui": "BAKARY",
+"pose": "bak_main_tendue@--0",
+"x": 0.27,
+"taille": 0.56,
+"retourne": true
+},
+{
+"qui": "MODIBO",
+"pose": "mod_banc@--0",
+"x": 0.65,
+"taille": 0.47,
+"retourne": true
+}
+]
+},
+{
+"plan": 18,
+"debut": "1:25.4",
+"duree": 5.4,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "AWA",
+"texte": "QUOI ?! Raser mon atelier d'amour ?! Karim, tu es un serpent venimeux en costume !",
+"cadrage": "wide",
+"acteurs": [
+{
+"qui": "MODIBO",
+"pose": "mod_banc@--0",
+"x": 0.5,
+"taille": 0.39,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_panique@--0",
+"x": 0.18,
+"taille": 0.47,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_pensive@--0",
+"x": 0.9,
+"taille": 0.42,
+"retourne": true
+},
+{
+"qui": "KARIM",
+"pose": "kar_colere@--0",
+"x": 0.25,
+"taille": 0.56,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_debout@--0",
+"x": 0.73,
+"taille": 0.53,
+"retourne": false
+}
+]
+},
+{
+"plan": 19,
+"debut": "1:30.8",
+"duree": 6.2,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "FATIM",
+"texte": "Et ma cabine de crédit ?! Tu oses planifier de tout détruire dans notre dos ?! Tu voulais nous diviser pour mieux nous balayer !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "FATIM",
+"pose": "fat_colere",
+"x": 0.72,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "KARIM",
+"pose": "kar_dos",
+"x": -0.05,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 20,
+"debut": "1:37.0",
+"duree": 4.7,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "KARIM",
+"texte": "Ce… ce n'est qu'un montage ! C'est une fausse vidéo fabriquée par ce gamin ! C'est archi faux !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_panique",
+"x": 0.45,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_dos",
+"x": 1.05,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 21,
+"debut": "1:41.6",
+"duree": 6.8,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "MODIBO",
+"texte": "La caméra de Moussa ne ment jamais, Karim. Tu voulais isoler Bakary avec tes millions pour ensuite détruire tout notre quartier sans résistance !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "MODIBO",
+"pose": "mod_doigt",
+"x": 0.25,
+"taille": 0.89,
+"retourne": false
+},
+{
+"qui": "KARIM",
+"pose": "kar_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 22,
+"debut": "1:48.5",
+"duree": 5.7,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "DIASABI",
+"texte": "À Bobo, on dit : le loup qui s'habille en mouton finit toujours par se faire démasquer par le berger !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "DIASABI",
+"pose": "dia_colere",
+"x": 0.35,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "KARIM",
+"pose": "kar_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 23,
+"debut": "1:54.1",
+"duree": 5.8,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "Tu croyais que ton argent pouvait acheter mon honneur et me faire trahir mes amis ? Tu t'es trompé de porte, Karim.",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "BAKARY",
+"pose": "bak_determine",
+"x": 0.35,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "KARIM",
+"pose": "kar_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 24,
+"debut": "1:60.0",
+"duree": 4.0,
+"type": "screen",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "Sounsouni · Offre de Karim Holding · [REFUSER L'OFFRE]",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 25,
+"debut": "2:04.0",
+"duree": 3.0,
+"type": "screen",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "Sounsouni · Offre refusée avec succès ✖",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 26,
+"debut": "2:07.0",
+"duree": 5.0,
+"type": "pensee_ecran",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "J'ai appuyé sur « Refuser ». L'offre de cinquante millions est annulée pour toujours !",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 27,
+"debut": "2:12.0",
+"duree": 2.4,
+"type": "wide",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "MOUSSA",
+"pose": "mou_panique",
+"x": 0.39,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "KADI",
+"pose": "kadi_banc_the",
+"x": 0.15,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "DIASABI",
+"pose": "dia_debout@--0",
+"x": 0.1,
+"taille": 0.53,
+"retourne": false
+},
+{
+"qui": "KARIM",
+"pose": "kar_panique@++0",
+"x": 0.3,
+"taille": 0.47,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_v_action_659144_01@--0",
+"x": 0.5,
+"taille": 0.45,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_explique@--0",
+"x": 0.84,
+"taille": 0.42,
+"retourne": true
+},
+{
+"qui": "BAKARY",
+"pose": "bak_main_tendue@--0",
+"x": 0.27,
+"taille": 0.56,
+"retourne": false
+},
+{
+"qui": "MODIBO",
+"pose": "mod_banc@--0",
+"x": 0.65,
+"taille": 0.47,
+"retourne": true
+}
+]
+},
+{
+"plan": 28,
+"debut": "2:14.4",
+"duree": 7.1,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "Mon kiosque n'est pas à vendre ! Le quartier n'est pas à vendre ! Ni l'atelier d'Awa, ni la cabine de Fatim ! Reprends tes millions et sors d'ici !",
+"cadrage": "wide",
+"acteurs": [
+{
+"qui": "MOUSSA",
+"pose": "mou_panique",
+"x": 0.39,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "KADI",
+"pose": "kadi_banc_the",
+"x": 0.15,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "MODIBO",
+"pose": "mod_banc@--+",
+"x": 0.5,
+"taille": 0.39,
+"retourne": true
+},
+{
+"qui": "DIASABI",
+"pose": "dia_colere@--0",
+"x": 0.1,
+"taille": 0.53,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_debout@++0",
+"x": 0.3,
+"taille": 0.45,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_colere@++0",
+"x": 0.88,
+"taille": 0.42,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_determine@--0",
+"x": 0.25,
+"taille": 0.56,
+"retourne": false
+},
+{
+"qui": "KARIM",
+"pose": "kar_panique@++0",
+"x": 0.73,
+"taille": 0.56,
+"retourne": false
+}
+]
+},
+{
+"plan": 29,
+"debut": "2:21.4",
+"duree": 1.4,
+"type": "close",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "MODIBO",
+"pose": "mod_bras_leves@++0",
+"x": 0.49,
+"taille": 0.89,
+"retourne": false
+}
+]
+},
+{
+"plan": 30,
+"debut": "2:22.8",
+"duree": 1.4,
+"type": "close",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "DIASABI",
+"pose": "dia_bras@++0",
+"x": 0.6,
+"taille": 1.38,
+"retourne": false
+}
+]
+},
+{
+"plan": 31,
+"debut": "2:24.2",
+"duree": 1.4,
+"type": "close",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "MOUSSA",
+"pose": "mou_the@++0",
+"x": 0.73,
+"taille": 1.38,
+"retourne": false
+}
+]
+},
+{
+"plan": 32,
+"debut": "2:25.6",
+"duree": 5.1,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "DIASABI",
+"texte": "Victoire ! À Bobo, on dit : un vrai chef ne vend pas la maison de sa famille pour remplir sa poche !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "DIASABI",
+"pose": "dia_joie",
+"x": 0.66,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 33,
+"debut": "2:30.7",
+"duree": 6.3,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "KARIM",
+"texte": "Tu es un imbécile, vendeur de thé ! Tu viens de refuser cinquante millions de francs ! Tu vas finir ta vie à balayer du charbon !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_colere",
+"x": 0.7,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 34,
+"debut": "2:37.0",
+"duree": 5.8,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "KARIM",
+"texte": "Et vous tous, vous croyez avoir gagné ? Vous allez tous le regretter ! Très amèrement ! Je reviendrai et vous n'aurez plus un centime !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_colere",
+"x": 0.38,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_dos",
+"x": 1.12,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 35,
+"debut": "2:42.8",
+"duree": 2.4,
+"type": "wide",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "MOUSSA",
+"pose": "mou_sourire",
+"x": 0.15,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "MODIBO",
+"pose": "mod_banc@--0",
+"x": 0.5,
+"taille": 0.39,
+"retourne": true
+},
+{
+"qui": "DIASABI",
+"pose": "dia_debout@--0",
+"x": 0.1,
+"taille": 0.53,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_explique@--0",
+"x": 0.3,
+"taille": 0.42,
+"retourne": true
+},
+{
+"qui": "KADI",
+"pose": "kadi_banc_the@--+",
+"x": 0.75,
+"taille": 0.35,
+"retourne": true
+},
+{
+"qui": "BAKARY",
+"pose": "bak_main_tendue@--0",
+"x": 0.27,
+"taille": 0.56,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_v_action_659144_01@---",
+"x": 0.73,
+"taille": 0.53,
+"retourne": false
+}
+]
+},
+{
+"plan": 36,
+"debut": "2:45.2",
+"duree": 5.0,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "AWA",
+"texte": "Vendeur de thé… pour une fois dans ta vie, tu as fait preuve d'un peu de cervelle et de courage.",
+"cadrage": "wide",
+"acteurs": [
+{
+"qui": "MOUSSA",
+"pose": "mou_sourire",
+"x": 0.15,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "MODIBO",
+"pose": "mod_banc@--0",
+"x": 0.5,
+"taille": 0.39,
+"retourne": false
+},
+{
+"qui": "DIASABI",
+"pose": "dia_gene@---",
+"x": 0.12,
+"taille": 0.53,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_salue@--0",
+"x": 0.3,
+"taille": 0.42,
+"retourne": false
+},
+{
+"qui": "KADI",
+"pose": "kadi_banc_the@--+",
+"x": 0.75,
+"taille": 0.35,
+"retourne": true
+},
+{
+"qui": "BAKARY",
+"pose": "bak_pointe@--0",
+"x": 0.25,
+"taille": 0.56,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_v_tour_702324_01@---",
+"x": 0.73,
+"taille": 0.53,
+"retourne": false
+}
+]
+},
+{
+"plan": 37,
+"debut": "2:50.2",
+"duree": 4.8,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "Tu vois, Awa… ton atelier est en sécurité. Je ne vendrai jamais ce qui te protège.",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "BAKARY",
+"pose": "bak_v_tour_650014_01",
+"x": 0.34,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_dos",
+"x": 1.12,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 38,
+"debut": "2:55.1",
+"duree": 7.1,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "AWA",
+"texte": "Merci… Mais ne t'habitue pas trop aux compliments ! Demain matin, ton thé sera toujours trop sucré et tes théières mal lavées !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "AWA",
+"pose": "awa_sourire_auto",
+"x": 0.48,
+"taille": 0.89,
+"retourne": true
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 39,
+"debut": "3:02.2",
+"duree": 1.4,
+"type": "close",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "BAKARY",
+"pose": "bak_rire@--0",
+"x": 0.75,
+"taille": 1.38,
+"retourne": false
+}
+]
+},
+{
+"plan": 40,
+"debut": "3:03.6",
+"duree": 4.7,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "FATIM",
+"texte": "Merci Bakary. Tu es vraiment un homme bien. Tu as pensé à nous avant d'écouter la cupidité.",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "FATIM",
+"pose": "fat_mains",
+"x": 0.69,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 41,
+"debut": "3:08.3",
+"duree": 6.0,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "KADI",
+"texte": "Qu'Allah bénisse ton commerce, mon fils. Tu as choisi la dignité et la famille du quartier. L'argent part, mais le respect demeure.",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "KADI",
+"pose": "kadi_banc_the",
+"x": 0.44,
+"taille": 1.38,
+"retourne": true
+},
+{
+"qui": "BAKARY",
+"pose": "bak_dos",
+"x": 0.16,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 42,
+"debut": "3:14.3",
+"duree": 6.6,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "DIASABI",
+"texte": "Et pour fêter cette grande victoire, le grand coach de Bobo offre des brochettes chaudes à tout le monde ! C'est la fête au kiosque !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "DIASABI",
+"pose": "dia_doigt",
+"x": 0.4,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "KADI",
+"pose": "kadi_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 43,
+"debut": "3:20.9",
+"duree": 6.0,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "MODIBO",
+"texte": "Des brochettes gratuites venant de Diasabi ? Mais dites-moi, est-ce que le ciel va tomber sur notre tête ce soir ?",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "MODIBO",
+"pose": "mod_doigt",
+"x": 0.25,
+"taille": 0.89,
+"retourne": false
+},
+{
+"qui": "DIASABI",
+"pose": "dia_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 44,
+"debut": "3:26.9",
+"duree": 1.4,
+"type": "close",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "DIASABI",
+"pose": "dia_gene@--0",
+"x": 0.63,
+"taille": 1.38,
+"retourne": true
+}
+]
+},
+{
+"plan": 45,
+"debut": "3:28.3",
+"duree": 4.1,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "DIASABI",
+"texte": "Bon… deux brochettes par personne ! Faut pas exagérer non plus, Van !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "DIASABI",
+"pose": "dia_main_coeur",
+"x": 0.66,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "MODIBO",
+"pose": "mod_dos",
+"x": -0.05,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 46,
+"debut": "3:32.5",
+"duree": 2.4,
+"type": "wide",
+"decor": "KIOSQUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "SEYDOU",
+"pose": "sey_debout_neutre",
+"x": 0.39,
+"taille": 0.31,
+"retourne": false
+},
+{
+"qui": "MOUSSA",
+"pose": "mou_sourire",
+"x": 0.15,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "MODIBO",
+"pose": "mod_banc@--0",
+"x": 0.5,
+"taille": 0.39,
+"retourne": true
+},
+{
+"qui": "DIASABI",
+"pose": "dia_gene@--0",
+"x": 0.12,
+"taille": 0.53,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_explique@--0",
+"x": 0.3,
+"taille": 0.42,
+"retourne": true
+},
+{
+"qui": "KADI",
+"pose": "kadi_banc@+++",
+"x": 0.76,
+"taille": 0.35,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_v_tour_650014_02@++0",
+"x": 0.25,
+"taille": 0.56,
+"retourne": true
+},
+{
+"qui": "AWA",
+"pose": "awa_v_action_659144_01@---",
+"x": 0.73,
+"taille": 0.53,
+"retourne": false
+}
+]
+},
+{
+"plan": 47,
+"debut": "3:34.9",
+"duree": 4.8,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "SEYDOU",
+"texte": "I ni tché ! Livraison Sounsouni pour le héros du quartier ! Un grand gâteau commandé spécialement pour fêter le kiosque !",
+"cadrage": "wide",
+"acteurs": [
+{
+"qui": "MOUSSA",
+"pose": "mou_sourire",
+"x": 0.39,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "KADI",
+"pose": "kadi_banc_the",
+"x": 0.15,
+"taille": 0.28,
+"retourne": false
+},
+{
+"qui": "MODIBO",
+"pose": "mod_assis_taquin@--+",
+"x": 0.5,
+"taille": 0.39,
+"retourne": false
+},
+{
+"qui": "AWA",
+"pose": "awa_taquin@--0",
+"x": 0.12,
+"taille": 0.45,
+"retourne": false
+},
+{
+"qui": "DIASABI",
+"pose": "dia_gene@--0",
+"x": 0.3,
+"taille": 0.53,
+"retourne": false
+},
+{
+"qui": "FATIM",
+"pose": "fat_mains@++0",
+"x": 0.9,
+"taille": 0.42,
+"retourne": false
+},
+{
+"qui": "BAKARY",
+"pose": "bak_v_tour_650014_02@++0",
+"x": 0.25,
+"taille": 0.56,
+"retourne": true
+},
+{
+"qui": "SEYDOU",
+"pose": "sey_debout_neutre@--0",
+"x": 0.73,
+"taille": 0.56,
+"retourne": false
+}
+]
+},
+{
+"plan": 48,
+"debut": "3:39.6",
+"duree": 3.0,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "Un gâteau ? Mais qui a fait cette commande sur Sounsouni ?",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "BAKARY",
+"pose": "bak_mains_levees",
+"x": 0.35,
+"taille": 0.89,
+"retourne": false
+},
+{
+"qui": "SEYDOU",
+"pose": "sey_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 49,
+"debut": "3:42.6",
+"duree": 4.9,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "SEYDOU",
+"texte": "C'est Tantie Kadi en personne ! Elle a cliqué sur son téléphone pour commander le plus beau gâteau de la pâtisserie !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "SEYDOU",
+"pose": "sey_debout_neutre",
+"x": 0.66,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "KADI",
+"pose": "kadi_dos",
+"x": -0.05,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 50,
+"debut": "3:47.5",
+"duree": 5.6,
+"type": "line",
+"decor": "KIOSQUE",
+"parle": "BAKARY",
+"texte": "Merci Seydou ! Merci Tantie Kadi ! Sounsouni rassemble toujours la famille et les vrais amis !",
+"cadrage": "epaule",
+"acteurs": [
+{
+"qui": "BAKARY",
+"pose": "bak_v_tour_650014_01",
+"x": 0.34,
+"taille": 1.38,
+"retourne": false
+},
+{
+"qui": "SEYDOU",
+"pose": "sey_dos",
+"x": 1.06,
+"taille": 1.93,
+"retourne": false
+}
+]
+},
+{
+"plan": 51,
+"debut": "3:53.1",
+"duree": 2.4,
+"type": "insert",
+"decor": "RUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 52,
+"debut": "3:55.5",
+"duree": 2.2,
+"type": "wide",
+"decor": "RUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_tel",
+"x": 0.5,
+"taille": 0.76,
+"retourne": false
+}
+]
+},
+{
+"plan": 53,
+"debut": "3:57.7",
+"duree": 6.3,
+"type": "line",
+"decor": "RUE",
+"parle": "KARIM",
+"texte": "Allô ? C'est Karim. Le plan A a totalement échoué. Le vendeur de thé a refusé les cinquante millions devant tout le quartier.",
+"cadrage": "seul",
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_tel",
+"x": 0.5,
+"taille": 1.38,
+"retourne": false
+}
+]
+},
+{
+"plan": 54,
+"debut": "4:04.0",
+"duree": 6.6,
+"type": "phonecall",
+"decor": "RUE",
+"parle": "VOIX_OFF",
+"texte": "Alors passe immédiatement au plan B. Déclenche l'opération contre leur quartier dès demain matin. Pas de pitié.",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 55,
+"debut": "4:10.6",
+"duree": 5.2,
+"type": "line",
+"decor": "RUE",
+"parle": "KARIM",
+"texte": "Bien compris. Ils vont voir ce qu'il en coûte de défier la holding. Demain, ce quartier commence son cauchemar.",
+"cadrage": "seul",
+"acteurs": [
+{
+"qui": "KARIM",
+"pose": "kar_tel",
+"x": 0.5,
+"taille": 1.38,
+"retourne": false
+}
+]
+},
+{
+"plan": 56,
+"debut": "4:15.8",
+"duree": 2.6,
+"type": "screen",
+"decor": "RUE",
+"parle": null,
+"texte": "À suivre…",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 57,
+"debut": "4:18.4",
+"duree": 8.0,
+"type": "endline",
+"decor": "RUE",
+"parle": "VOIX_OFF",
+"texte": "Sur Sounsouni, la solidarité d'un quartier est plus forte que toutes les attaques. Retrouvez vos commerces préférés sur Android, et bientôt sur iPhone.",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 58,
+"debut": "4:26.3",
+"duree": 4.5,
+"type": "endline",
+"decor": "RUE",
+"parle": "VOIX_OFF",
+"texte": "Pour télécharger l'application Sounsouni, rendez-vous sur le site sounsouni.pro.",
+"cadrage": null,
+"acteurs": []
+},
+{
+"plan": 59,
+"debut": "4:30.9",
+"duree": 3.0,
+"type": "endcard",
+"decor": "RUE",
+"parle": null,
+"texte": "",
+"cadrage": null,
+"acteurs": []
+}
+]

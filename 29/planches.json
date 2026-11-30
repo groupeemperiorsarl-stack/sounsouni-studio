@@ -1,0 +1,230 @@
+{
+ "script": "demandes/episode_29.txt",
+ "questions": [
+  {
+   "sujet": "pose",
+   "who": "AWA",
+   "plans": [
+    16
+   ],
+   "options": [
+    {
+     "valeur": {
+      "who": "AWA",
+      "key": "awa_pointe"
+     },
+     "texte": "colere · crie · pointe (actuelle)",
+     "lettre": "A"
+    },
+    {
+     "valeur": {
+      "who": "AWA",
+      "key": "awa_debout"
+     },
+     "texte": "colere · furieux · determine",
+     "lettre": "B"
+    },
+    {
+     "valeur": {
+      "who": "AWA",
+      "key": "awa_doigt_bouche"
+     },
+     "texte": "gene · surpris",
+     "lettre": "C"
+    },
+    {
+     "valeur": {
+      "who": "AWA",
+      "key": "awa_choc2"
+     },
+     "texte": "choc",
+     "lettre": "D"
+    }
+   ],
+   "n": 1,
+   "sigs": {
+    "16": "AWA|Il veut raser mon atelier… Le travail de toute ma vie ?!#0"
+   }
+  },
+  {
+   "sujet": "pose",
+   "who": "MODIBO",
+   "plans": [
+    29
+   ],
+   "options": [
+    {
+     "valeur": {
+      "who": "MODIBO",
+      "key": "mod_bras_leves"
+     },
+     "texte": "joie · content · victoire (actuelle)",
+     "lettre": "A"
+    },
+    {
+     "valeur": {
+      "who": "MODIBO",
+      "key": "mod_joie"
+     },
+     "texte": "joie · content · victoire",
+     "lettre": "B"
+    },
+    {
+     "valeur": {
+      "who": "MODIBO",
+      "key": "mod_assis_rire"
+     },
+     "texte": "rire · assis",
+     "lettre": "C"
+    },
+    {
+     "valeur": {
+      "who": "MODIBO",
+      "key": "mod_assis_mefiant"
+     },
+     "texte": "mefiant · assis",
+     "lettre": "D"
+    }
+   ],
+   "n": 2,
+   "sigs": {
+    "29": "BAKARY|Mon kiosque n'est pas à vendre ! Le quartier n'est pas à ven#1"
+   }
+  },
+  {
+   "sujet": "pose",
+   "who": "MOUSSA",
+   "plans": [
+    31
+   ],
+   "options": [
+    {
+     "valeur": {
+      "who": "MOUSSA",
+      "key": "mou_the"
+     },
+     "texte": "sourire · offre · verre (actuelle)",
+     "lettre": "A"
+    },
+    {
+     "valeur": {
+      "who": "MOUSSA",
+      "key": "mou_sourire"
+     },
+     "texte": "sourire",
+     "lettre": "B"
+    },
+    {
+     "valeur": {
+      "who": "MOUSSA",
+      "key": "mou_content"
+     },
+     "texte": "content",
+     "lettre": "C"
+    },
+    {
+     "valeur": {
+      "who": "MOUSSA",
+      "key": "mou_fier"
+     },
+     "texte": "fier",
+     "lettre": "D"
+    }
+   ],
+   "n": 3,
+   "sigs": {
+    "31": "BAKARY|Mon kiosque n'est pas à vendre ! Le quartier n'est pas à ven#3"
+   }
+  },
+  {
+   "sujet": "pose",
+   "who": "AWA",
+   "plans": [
+    38
+   ],
+   "options": [
+    {
+     "valeur": {
+      "who": "AWA",
+      "key": "awa_sourire_auto"
+     },
+     "texte": "sourire · content · grand_sourire (actuelle)",
+     "lettre": "A"
+    },
+    {
+     "valeur": {
+      "who": "AWA",
+      "key": "awa_v_tour_702324_01"
+     },
+     "texte": "sourire · bras_croises · trois_quarts",
+     "lettre": "B"
+    },
+    {
+     "valeur": {
+      "who": "AWA",
+      "key": "awa_v_tour_702324_02"
+     },
+     "texte": "sourire · bras_croises · trois_quarts",
+     "lettre": "C"
+    },
+    {
+     "valeur": {
+      "who": "AWA",
+      "key": "awa_v_tour_702324_03"
+     },
+     "texte": "sourire · bras_croises · trois_quarts",
+     "lettre": "D"
+    }
+   ],
+   "n": 4,
+   "sigs": {
+    "38": "AWA|Merci… Mais ne t'habitue pas trop aux compliments ! Demain m#0"
+   }
+  },
+  {
+   "sujet": "pose",
+   "who": "DIASABI",
+   "plans": [
+    44
+   ],
+   "options": [
+    {
+     "valeur": {
+      "who": "DIASABI",
+      "key": "dia_gene"
+     },
+     "texte": "gene · confus (actuelle)",
+     "lettre": "A"
+    },
+    {
+     "valeur": {
+      "who": "DIASABI",
+      "key": "dia_visage_triste"
+     },
+     "texte": "triste · gene",
+     "lettre": "B"
+    },
+    {
+     "valeur": {
+      "who": "DIASABI",
+      "key": "dia_debout"
+     },
+     "texte": "neutre",
+     "lettre": "C"
+    },
+    {
+     "valeur": {
+      "who": "DIASABI",
+      "key": "dia_main_coeur"
+     },
+     "texte": "fier · sincere · amoureux",
+     "lettre": "D"
+    }
+   ],
+   "n": 5,
+   "sigs": {
+    "44": "MODIBO|Des brochettes gratuites venant de Diasabi ? Mais dites-moi,#1"
+   }
+  }
+ ]
+}
