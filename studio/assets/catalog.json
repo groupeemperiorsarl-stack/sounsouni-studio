@@ -9210,7 +9210,8 @@
    "props": [],
    "genere": "gemini",
    "depart": "kar_moqueur",
-   "mouth_auto": true
+   "mouth_auto": true,
+   "props_auto": {}
   },
   "kar_panique": {
    "char": "KARIM",
@@ -9228,7 +9229,8 @@
    "props": [],
    "genere": "gemini",
    "depart": "kar_moqueur",
-   "mouth_auto": true
+   "mouth_auto": true,
+   "props_auto": {}
   },
   "kar_assis_colere": {
    "char": "KARIM",
@@ -9247,7 +9249,8 @@
    "props": [],
    "genere": "gemini",
    "depart": "kar_moqueur",
-   "mouth_auto": true
+   "mouth_auto": true,
+   "props_auto": {}
   },
   "fat_colere": {
    "char": "FATIM",
@@ -9265,7 +9268,8 @@
    "props": [],
    "genere": "gemini",
    "depart": "fat_serieux",
-   "mouth_auto": true
+   "mouth_auto": true,
+   "props_auto": {}
   },
   "awa_taquin": {
    "char": "AWA",
@@ -9283,7 +9287,8 @@
    "props": [],
    "genere": "gemini",
    "depart": "awa_v_action_659144_01",
-   "mouth_auto": true
+   "mouth_auto": true,
+   "props_auto": {}
   }
  },
  "decors": {
