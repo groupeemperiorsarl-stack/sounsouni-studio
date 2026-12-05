@@ -1,5 +1,5 @@
 """Prépare les données de la nuit dans donnees/ :
-1. vraie parole bambara publique (RobotsMali afvoices + bam-asr-early, CC-BY 4.0) : quelques morceaux
+1. vraie parole bambara publique (RobotsMali afvoices + bam-asr-early, CC-BY 4.0 ; + afvoices « deux machines d'accord ») : quelques morceaux
    différents chaque nuit (rotation), sans jamais prendre les phrases de l'examen ;
 2. toutes les phrases du commerce lues par Gemini (R2 privé), sauf celles réservées à l'examen.
 Sortie : donnees/entrainement.json (format NeMo) + donnees/examen_commerce.jsonl"""
@@ -15,6 +15,14 @@ HF = 'https://huggingface.co'
 #  - RobotsMali/bam-asr-early (CC-BY 4.0, ~37 h : griots « jeli », Mali pensé, collecte RT…).
 # Soloni a appris sur Kunkado (~40 h) : ces voix-là sont nouvelles pour lui.
 JEUX = [('RobotsMali/afvoices', 'human-corrected/train-', 'text'), ('RobotsMali/bam-asr-early', '/train/', 'bam')]
+ACCORDS = [   # 5/12/2026 (Issa : « il faut trouver des voix ») : ~600 000 phrases d'afvoices écrites par DEUX machines différentes
+        # (label-v1 et label-v2, CC-BY 4.0). Sans humain : on ne garde que les phrases où les deux machines écrivent presque
+        # la même chose (moins de 5 % de lettres différentes) — quand deux lectures indépendantes s'accordent, c'est presque toujours juste.
+    # Mesuré le 5/12 : environ 1 phrase sur 10 passe (≈ 0,15 h par morceau), soit ≈ 20 h propres en tout. En plus des morceaux humains.
+        ('RobotsMali/afvoices', 'model-annotated/train-', ('label-v1', 'label-v2')), ('RobotsMali/afvoices', 'short/train-', ('label-v1', 'label-v2'))]
+ACCORD = float(os.environ.get('ACCORD', '0.05'))
+NB_ACCORDS = int(os.environ.get('MORCEAUX_ACCORD', '6'))
+FINBAM = 'RobotsMali/finBamSpeech'   # 800 phrases lues (finance, banque, paiements : proche du commerce), CC-BY 4.0
 NB_MORCEAUX = int(os.environ.get('MORCEAUX', '14'))   # 1 morceau ≈ 1 h 15 (afvoices) ou ≈ 2 h 30 (bam-asr-early)
 OUT = os.path.join(DOSSIER, 'donnees'); os.makedirs(f'{OUT}/audio', exist_ok=True)
 
@@ -24,13 +32,17 @@ def vers16k(a, sr):
         import librosa; a = librosa.resample(a.astype(np.float32), orig_sr=sr, target_sr=16000)
     return a.astype(np.float32)
 
-def reserve():
-    """Liste de tous les morceaux des jeux, dans un ordre fixe mélangé (les deux jeux alternent)."""
+def reserve(jeux=None):
+    """Liste de tous les morceaux des jeux, dans un ordre fixe mélangé (les jeux alternent)."""
     tout = []
-    for jeu, motif, col in JEUX:
+    for jeu, motif, col in (jeux or JEUX):
         t = json.load(urllib.request.urlopen(f'{HF}/api/datasets/{jeu}/tree/main?recursive=true'))
         tout += sorted((jeu, f['path'], col) for f in t if f['type'] == 'file' and motif in f['path'] and f['path'].endswith(('.parquet', '.arrow')))
-    import random; random.Random(7).shuffle(tout)
+    par = {}
+    for x in tout: par.setdefault((x[0], str(x[2])), []).append(x)
+    import random
+    for L in par.values(): random.Random(7).shuffle(L)
+    tout = [L[i] for i in range(max(len(L) for L in par.values())) for L in par.values() if i < len(L)]
     return tout
 
 def lignes(f):
@@ -54,13 +66,27 @@ def parole(nuit):
     interdits = {x['texte'] for x in lire_jsonl(f'{DOSSIER}/test/parole.jsonl')}
     R = reserve(); debut = (nuit * NB_MORCEAUX) % len(R); man = []
     print(f'{len(R)} morceaux dans la réserve ; cette nuit : {NB_MORCEAUX} à partir du n° {debut}', flush=True)
-    for j in range(NB_MORCEAUX):
-        jeu, chemin, col = R[(debut + j) % len(R)]; f = '/tmp/morceau' + os.path.splitext(chemin)[1]; n0 = len(man)
+    choisis = [R[(debut + j) % len(R)] for j in range(NB_MORCEAUX)]
+    if NB_ACCORDS:
+        try:
+            RA = reserve(ACCORDS); da = (nuit * NB_ACCORDS) % len(RA); choisis += [RA[(da + j) % len(RA)] for j in range(NB_ACCORDS)]
+            print(f'+ {NB_ACCORDS} morceaux « deux machines d\'accord » (réserve : {len(RA)})', flush=True)
+        except Exception as e: print('réserve « accord » illisible', e)
+    for jeu, chemin, col in choisis:
+        f = '/tmp/morceau' + os.path.splitext(chemin)[1]; n0 = len(man)
         try: urllib.request.urlretrieve(f'{HF}/datasets/{jeu}/resolve/main/{chemin}', f)
         except Exception as e: print('morceau illisible', chemin, e); continue
         k = 0
         for t in lignes(f):
-            T, D, A = t.column(col).to_pylist(), t.column('duration').to_pylist(), t.column('audio').to_pylist()
+            if isinstance(col, tuple):   # deux lectures par deux machines : gardée seulement si elles s'accordent
+                import jiwer
+                V1, V2 = t.column(col[0]).to_pylist(), t.column(col[1]).to_pylist(); T = []
+                for u, v in zip(V1, V2):
+                    u, v = propre(u), propre(v)
+                    T.append(v if u and v and len(v.split()) >= 2 and jiwer.cer(v, u) <= ACCORD else '')
+                del V1, V2
+            else: T = t.column(col).to_pylist()
+            D, A = t.column('duration').to_pylist(), t.column('audio').to_pylist()
             for i in range(len(T)):
                 k += 1
                 if k > int(os.environ.get('MAX_LIGNES', '999999')): break
@@ -74,6 +100,25 @@ def parole(nuit):
         os.remove(f); h = sum(x['duration'] for x in man[n0:]) / 3600
         print(f'{jeu.split("/")[1]} {chemin.split("/")[-1]} : +{len(man) - n0} phrases ({h:.1f} h), total {len(man)}', flush=True)
     return man
+
+def finbam():
+    """FinBamSpeech (RobotsMali) : 750 phrases de finance pour apprendre, 50 pour l'examen « commerce » (vraie voix humaine)."""
+    man, exam = [], []
+    for part, L in (('train', man), ('test', exam)):
+        f = f'/tmp/finbam_{part}.parquet'
+        try: urllib.request.urlretrieve(f'{HF}/datasets/{FINBAM}/resolve/main/data/{part}-00000-of-00001.parquet', f)
+        except Exception as e: print('FinBamSpeech illisible', e); continue
+        for t in lignes(f):
+            for txt, au in zip(t.column('text').to_pylist(), t.column('audio').to_pylist()):
+                txt = propre(txt)
+                if not txt or not au or not au.get('bytes'): continue
+                a, sr = sf.read(io.BytesIO(au['bytes'])); a = vers16k(a, sr); d = len(a) / 16000
+                if not 0.8 <= d <= 20: continue
+                p = f'{OUT}/audio/f{part[1]}{len(L)}.flac'; sf.write(p, a, 16000)
+                L.append({'audio_filepath': p, 'duration': round(d, 2), 'text': txt})
+        os.remove(f)
+    print(f'FinBamSpeech : {len(man)} pour apprendre, {len(exam)} pour l\'examen')
+    return man, exam
 
 def commerce():
     c = r2(); man, exam = [], []
@@ -92,7 +137,7 @@ def commerce():
 
 if __name__ == '__main__':
     nuit = int(os.environ.get('NUIT', (datetime.date.today() - datetime.date(2026, 11, 29)).days))
-    p = parole(nuit); m, e = commerce()
+    p = parole(nuit); m, e = commerce(); fm, fe = finbam(); m += fm; e += fe
     # les phrases du commerce sont rares : on les montre 3 fois pour qu'elles pèsent assez
     ecrire_jsonl(f'{OUT}/entrainement.json', p + m * 3)
     ecrire_jsonl(f'{OUT}/examen_commerce.jsonl', [{'audio': x['audio_filepath'], 'texte': x['text']} for x in e])
