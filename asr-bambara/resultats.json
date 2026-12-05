@@ -292,5 +292,54 @@
    "heures": 13.98
   },
   "duree_min": 165
+ },
+ {
+  "jour": "2026-12-05",
+  "reference": "meilleur actuel",
+  "avant": {
+   "parole": {
+    "mots": 0.2741,
+    "lettres": 0.1198,
+    "n": 300
+   },
+   "lecons": {
+    "mots": 0.4783,
+    "lettres": 0.3911,
+    "n": 4
+   },
+   "commerce": {
+    "mots": 0.3839,
+    "lettres": 0.1747,
+    "n": 55
+   }
+  },
+  "apres": {
+   "parole": {
+    "mots": 0.2758,
+    "lettres": 0.1179,
+    "n": 300
+   },
+   "lecons": {
+    "mots": 0.4783,
+    "lettres": 0.3745,
+    "n": 4
+   },
+   "commerce": {
+    "mots": 0.2043,
+    "lettres": 0.0673,
+    "n": 55
+   }
+  },
+  "garde": true,
+  "range": true,
+  "r2": true,
+  "donnees": {
+   "nuit": 6,
+   "parole": 23889,
+   "commerce": 815,
+   "examen_commerce": 55,
+   "heures": 17.29
+  },
+  "duree_min": 230
  }
 ]
