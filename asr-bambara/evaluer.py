@@ -40,7 +40,11 @@ if ref is None:
     from huggingface_hub import snapshot_download
     ref = glob.glob(snapshot_download(SOLONI, allow_patterns=['*.nemo']) + '/*.nemo')[0]; nom_ref = 'Soloni d\'origine'
 avant = noter(charger(ref), E); apres = noter(charger(f'{DOSSIER}/candidat.nemo'), E)
-garde = score(apres) < score(avant) and apres['parole']['mots'] <= avant['parole']['mots'] + 0.005
+# 6/12/2026 : la tolérance de +0,5 point sur la vraie parole s'additionnait nuit après nuit (27,4 → 27,6 → 27,7 %).
+# Désormais la vraie parole ne doit jamais dépasser le meilleur résultat jamais gardé + 0,5 point.
+_h = json.load(open(f'{DOSSIER}/resultats.json')) if os.path.exists(f'{DOSSIER}/resultats.json') else []
+plancher = min([e['apres']['parole']['mots'] for e in _h if e.get('garde')] + [avant['parole']['mots']])
+garde = score(apres) < score(avant) and apres['parole']['mots'] <= min(avant['parole']['mots'], plancher) + 0.005
 stats = json.load(open(f'{DOSSIER}/donnees/stats.json')) if os.path.exists(f'{DOSSIER}/donnees/stats.json') else {}
 jour = datetime.datetime.utcnow().strftime('%Y-%m-%d')
 range_ok = False
